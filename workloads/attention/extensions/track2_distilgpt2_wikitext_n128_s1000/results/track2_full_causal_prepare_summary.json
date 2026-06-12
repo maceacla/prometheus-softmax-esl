@@ -1,0 +1,1300 @@
+{
+  "heads": 12,
+  "mode": "full_causal_board_replay",
+  "per_n": {
+    "1": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n001_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 0,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 1,
+      "rows": 12000
+    },
+    "10": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n010_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 9,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 10,
+      "rows": 12000
+    },
+    "100": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n100_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 99,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 100,
+      "rows": 12000
+    },
+    "101": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n101_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 100,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 101,
+      "rows": 12000
+    },
+    "102": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n102_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 101,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 102,
+      "rows": 12000
+    },
+    "103": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n103_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 102,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 103,
+      "rows": 12000
+    },
+    "104": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n104_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 103,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 104,
+      "rows": 12000
+    },
+    "105": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n105_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 104,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 105,
+      "rows": 12000
+    },
+    "106": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n106_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 105,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 106,
+      "rows": 12000
+    },
+    "107": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n107_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 106,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 107,
+      "rows": 12000
+    },
+    "108": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n108_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 107,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 108,
+      "rows": 12000
+    },
+    "109": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n109_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 108,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 109,
+      "rows": 12000
+    },
+    "11": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n011_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 10,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 11,
+      "rows": 12000
+    },
+    "110": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n110_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 109,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 110,
+      "rows": 12000
+    },
+    "111": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n111_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 110,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 111,
+      "rows": 12000
+    },
+    "112": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n112_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 111,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 112,
+      "rows": 12000
+    },
+    "113": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n113_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 112,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 113,
+      "rows": 12000
+    },
+    "114": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n114_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 113,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 114,
+      "rows": 12000
+    },
+    "115": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n115_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 114,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 115,
+      "rows": 12000
+    },
+    "116": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n116_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 115,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 116,
+      "rows": 12000
+    },
+    "117": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n117_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 116,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 117,
+      "rows": 12000
+    },
+    "118": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n118_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 117,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 118,
+      "rows": 12000
+    },
+    "119": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n119_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 118,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 119,
+      "rows": 12000
+    },
+    "12": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n012_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 11,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 12,
+      "rows": 12000
+    },
+    "120": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n120_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 119,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 120,
+      "rows": 12000
+    },
+    "121": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n121_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 120,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 121,
+      "rows": 12000
+    },
+    "122": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n122_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 121,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 122,
+      "rows": 12000
+    },
+    "123": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n123_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 122,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 123,
+      "rows": 12000
+    },
+    "124": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n124_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 123,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 124,
+      "rows": 12000
+    },
+    "125": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n125_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 124,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 125,
+      "rows": 12000
+    },
+    "126": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n126_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 125,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 126,
+      "rows": 12000
+    },
+    "127": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n127_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 126,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 127,
+      "rows": 12000
+    },
+    "128": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n128_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 127,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 128,
+      "rows": 12000
+    },
+    "13": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n013_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 12,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 13,
+      "rows": 12000
+    },
+    "14": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n014_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 13,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 14,
+      "rows": 12000
+    },
+    "15": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n015_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 14,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 15,
+      "rows": 12000
+    },
+    "16": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n016_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 15,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 16,
+      "rows": 12000
+    },
+    "17": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n017_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 16,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 17,
+      "rows": 12000
+    },
+    "18": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n018_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 17,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 18,
+      "rows": 12000
+    },
+    "19": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n019_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 18,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 19,
+      "rows": 12000
+    },
+    "2": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n002_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 1,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 2,
+      "rows": 12000
+    },
+    "20": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n020_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 19,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 20,
+      "rows": 12000
+    },
+    "21": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n021_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 20,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 21,
+      "rows": 12000
+    },
+    "22": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n022_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 21,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 22,
+      "rows": 12000
+    },
+    "23": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n023_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 22,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 23,
+      "rows": 12000
+    },
+    "24": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n024_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 23,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 24,
+      "rows": 12000
+    },
+    "25": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n025_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 24,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 25,
+      "rows": 12000
+    },
+    "26": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n026_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 25,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 26,
+      "rows": 12000
+    },
+    "27": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n027_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 26,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 27,
+      "rows": 12000
+    },
+    "28": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n028_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 27,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 28,
+      "rows": 12000
+    },
+    "29": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n029_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 28,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 29,
+      "rows": 12000
+    },
+    "3": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n003_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 2,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 3,
+      "rows": 12000
+    },
+    "30": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n030_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 29,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 30,
+      "rows": 12000
+    },
+    "31": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n031_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 30,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 31,
+      "rows": 12000
+    },
+    "32": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n032_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 31,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 32,
+      "rows": 12000
+    },
+    "33": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n033_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 32,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 33,
+      "rows": 12000
+    },
+    "34": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n034_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 33,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 34,
+      "rows": 12000
+    },
+    "35": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n035_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 34,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 35,
+      "rows": 12000
+    },
+    "36": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n036_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 35,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 36,
+      "rows": 12000
+    },
+    "37": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n037_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 36,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 37,
+      "rows": 12000
+    },
+    "38": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n038_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 37,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 38,
+      "rows": 12000
+    },
+    "39": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n039_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 38,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 39,
+      "rows": 12000
+    },
+    "4": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n004_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 3,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 4,
+      "rows": 12000
+    },
+    "40": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n040_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 39,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 40,
+      "rows": 12000
+    },
+    "41": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n041_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 40,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 41,
+      "rows": 12000
+    },
+    "42": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n042_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 41,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 42,
+      "rows": 12000
+    },
+    "43": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n043_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 42,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 43,
+      "rows": 12000
+    },
+    "44": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n044_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 43,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 44,
+      "rows": 12000
+    },
+    "45": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n045_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 44,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 45,
+      "rows": 12000
+    },
+    "46": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n046_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 45,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 46,
+      "rows": 12000
+    },
+    "47": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n047_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 46,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 47,
+      "rows": 12000
+    },
+    "48": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n048_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 47,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 48,
+      "rows": 12000
+    },
+    "49": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n049_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 48,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 49,
+      "rows": 12000
+    },
+    "5": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n005_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 4,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 5,
+      "rows": 12000
+    },
+    "50": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n050_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 49,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 50,
+      "rows": 12000
+    },
+    "51": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n051_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 50,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 51,
+      "rows": 12000
+    },
+    "52": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n052_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 51,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 52,
+      "rows": 12000
+    },
+    "53": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n053_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 52,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 53,
+      "rows": 12000
+    },
+    "54": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n054_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 53,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 54,
+      "rows": 12000
+    },
+    "55": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n055_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 54,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 55,
+      "rows": 12000
+    },
+    "56": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n056_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 55,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 56,
+      "rows": 12000
+    },
+    "57": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n057_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 56,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 57,
+      "rows": 12000
+    },
+    "58": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n058_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 57,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 58,
+      "rows": 12000
+    },
+    "59": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n059_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 58,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 59,
+      "rows": 12000
+    },
+    "6": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n006_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 5,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 6,
+      "rows": 12000
+    },
+    "60": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n060_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 59,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 60,
+      "rows": 12000
+    },
+    "61": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n061_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 60,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 61,
+      "rows": 12000
+    },
+    "62": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n062_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 61,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 62,
+      "rows": 12000
+    },
+    "63": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n063_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 62,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 63,
+      "rows": 12000
+    },
+    "64": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n064_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 63,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 64,
+      "rows": 12000
+    },
+    "65": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n065_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 64,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 65,
+      "rows": 12000
+    },
+    "66": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n066_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 65,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 66,
+      "rows": 12000
+    },
+    "67": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n067_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 66,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 67,
+      "rows": 12000
+    },
+    "68": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n068_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 67,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 68,
+      "rows": 12000
+    },
+    "69": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n069_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 68,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 69,
+      "rows": 12000
+    },
+    "7": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n007_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 6,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 7,
+      "rows": 12000
+    },
+    "70": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n070_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 69,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 70,
+      "rows": 12000
+    },
+    "71": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n071_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 70,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 71,
+      "rows": 12000
+    },
+    "72": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n072_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 71,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 72,
+      "rows": 12000
+    },
+    "73": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n073_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 72,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 73,
+      "rows": 12000
+    },
+    "74": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n074_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 73,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 74,
+      "rows": 12000
+    },
+    "75": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n075_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 74,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 75,
+      "rows": 12000
+    },
+    "76": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n076_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 75,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 76,
+      "rows": 12000
+    },
+    "77": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n077_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 76,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 77,
+      "rows": 12000
+    },
+    "78": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n078_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 77,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 78,
+      "rows": 12000
+    },
+    "79": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n079_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 78,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 79,
+      "rows": 12000
+    },
+    "8": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n008_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 7,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 8,
+      "rows": 12000
+    },
+    "80": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n080_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 79,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 80,
+      "rows": 12000
+    },
+    "81": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n081_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 80,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 81,
+      "rows": 12000
+    },
+    "82": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n082_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 81,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 82,
+      "rows": 12000
+    },
+    "83": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n083_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 82,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 83,
+      "rows": 12000
+    },
+    "84": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n084_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 83,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 84,
+      "rows": 12000
+    },
+    "85": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n085_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 84,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 85,
+      "rows": 12000
+    },
+    "86": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n086_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 85,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 86,
+      "rows": 12000
+    },
+    "87": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n087_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 86,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 87,
+      "rows": 12000
+    },
+    "88": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n088_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 87,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 88,
+      "rows": 12000
+    },
+    "89": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n089_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 88,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 89,
+      "rows": 12000
+    },
+    "9": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n009_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 8,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 9,
+      "rows": 12000
+    },
+    "90": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n090_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 89,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 90,
+      "rows": 12000
+    },
+    "91": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n091_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 90,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 91,
+      "rows": 12000
+    },
+    "92": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n092_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 91,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 92,
+      "rows": 12000
+    },
+    "93": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n093_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 92,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 93,
+      "rows": 12000
+    },
+    "94": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n094_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 93,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 94,
+      "rows": 12000
+    },
+    "95": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n095_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 94,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 95,
+      "rows": 12000
+    },
+    "96": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n096_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 95,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 96,
+      "rows": 12000
+    },
+    "97": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n097_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 96,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 97,
+      "rows": 12000
+    },
+    "98": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n098_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 97,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 98,
+      "rows": 12000
+    },
+    "99": {
+      "input_csv": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_full_causal_n099_coprocessor_inputs.csv",
+      "q16_saturation_count": 0,
+      "query_index": 98,
+      "regenerated": true,
+      "row_index_mapping": "row_index = sample_index * heads + head_index",
+      "row_length_n": 99,
+      "rows": 12000
+    }
+  },
+  "row_lengths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128
+  ],
+  "rows_per_length": 12000,
+  "run_id": "track2_distilgpt2_wikitext_n128_s1000",
+  "samples": 1000,
+  "score_tensor_shape": [
+    1000,
+    12,
+    128,
+    128
+  ],
+  "sequence_length_n": 128,
+  "source_attention_scores": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/artifacts/attention_scores_fp32.npy",
+  "total_rows": 1536000
+}

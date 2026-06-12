@@ -1,0 +1,255 @@
+{
+  "aggregate": {
+    "all_bit_exact": true,
+    "max_abs_q16_diff": 0,
+    "nonzero_q16_diff_count": 0,
+    "row_lengths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "total_rows": 800
+  },
+  "board_runs": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_variable_n_board_runs.json",
+  "per_n": {
+    "1": {
+      "board_elapsed_seconds": 5.891132354736328,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.0,
+        "board_mean_l1": 0.0,
+        "board_median_l1": 0.0,
+        "board_p95_l1": 0.0
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n1_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 213,
+        "cycles_mean": 213.0,
+        "cycles_min": 213,
+        "rows": 100,
+        "sum_prob_max": 1.0,
+        "sum_prob_mean": 1.0,
+        "sum_prob_min": 1.0,
+        "sum_q16_max": 65536,
+        "sum_q16_mean": 65536.0,
+        "sum_q16_min": 65536
+      },
+      "row_length_n": 1,
+      "rows": 100
+    },
+    "128": {
+      "board_elapsed_seconds": 6.936533451080322,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.07750567705726481,
+        "board_mean_l1": 0.03741671225780056,
+        "board_median_l1": 0.03695471366704672,
+        "board_p95_l1": 0.06689127094208258
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n128_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 322,
+        "cycles_mean": 322.0,
+        "cycles_min": 322,
+        "rows": 100,
+        "sum_prob_max": 1.0092620849609375,
+        "sum_prob_mean": 1.0018510437011718,
+        "sum_prob_min": 0.996063232421875,
+        "sum_q16_max": 66143,
+        "sum_q16_mean": 65657.31,
+        "sum_q16_min": 65278
+      },
+      "row_length_n": 128,
+      "rows": 100
+    },
+    "16": {
+      "board_elapsed_seconds": 5.234345436096191,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.01630943994158511,
+        "board_mean_l1": 0.005245869454990582,
+        "board_median_l1": 0.005302870358851181,
+        "board_p95_l1": 0.010016251006645587
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n16_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 238,
+        "cycles_mean": 238.0,
+        "cycles_min": 238,
+        "rows": 100,
+        "sum_prob_max": 1.0099029541015625,
+        "sum_prob_mean": 1.002349853515625,
+        "sum_prob_min": 0.9887542724609375,
+        "sum_q16_max": 66185,
+        "sum_q16_mean": 65690.0,
+        "sum_q16_min": 64799
+      },
+      "row_length_n": 16,
+      "rows": 100
+    },
+    "2": {
+      "board_elapsed_seconds": 5.205297470092773,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.01056369000011892,
+        "board_mean_l1": 0.001072813908934183,
+        "board_median_l1": 0.0006484985351563229,
+        "board_p95_l1": 0.0038316294548675837
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n2_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 229,
+        "cycles_mean": 229.0,
+        "cycles_min": 229,
+        "rows": 100,
+        "sum_prob_max": 1.0074615478515625,
+        "sum_prob_mean": 1.0006515502929687,
+        "sum_prob_min": 1.0000457763671875,
+        "sum_q16_max": 66025,
+        "sum_q16_mean": 65578.7,
+        "sum_q16_min": 65539
+      },
+      "row_length_n": 2,
+      "rows": 100
+    },
+    "32": {
+      "board_elapsed_seconds": 5.529989719390869,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.018172926500169204,
+        "board_mean_l1": 0.008594273576634372,
+        "board_median_l1": 0.008515729855237608,
+        "board_p95_l1": 0.015141550028897622
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n32_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 250,
+        "cycles_mean": 250.0,
+        "cycles_min": 250,
+        "rows": 100,
+        "sum_prob_max": 1.0097808837890625,
+        "sum_prob_mean": 1.0031765747070311,
+        "sum_prob_min": 0.9965667724609375,
+        "sum_q16_max": 66177,
+        "sum_q16_mean": 65744.18,
+        "sum_q16_min": 65311
+      },
+      "row_length_n": 32,
+      "rows": 100
+    },
+    "4": {
+      "board_elapsed_seconds": 5.030010223388672,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.01930587111212517,
+        "board_mean_l1": 0.0030683426012823806,
+        "board_median_l1": 0.0010514900905740103,
+        "board_p95_l1": 0.011532690481802527
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n4_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 229,
+        "cycles_mean": 229.0,
+        "cycles_min": 229,
+        "rows": 100,
+        "sum_prob_max": 1.0098114013671875,
+        "sum_prob_mean": 1.001471710205078,
+        "sum_prob_min": 0.9974517822265625,
+        "sum_q16_max": 66179,
+        "sum_q16_mean": 65632.45,
+        "sum_q16_min": 65369
+      },
+      "row_length_n": 4,
+      "rows": 100
+    },
+    "64": {
+      "board_elapsed_seconds": 5.9533610343933105,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.03595637017438378,
+        "board_mean_l1": 0.015515246846575535,
+        "board_median_l1": 0.012759737676161672,
+        "board_p95_l1": 0.03209895405495089
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n64_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 274,
+        "cycles_mean": 274.0,
+        "cycles_min": 274,
+        "rows": 100,
+        "sum_prob_max": 1.0093231201171875,
+        "sum_prob_mean": 1.0021319580078125,
+        "sum_prob_min": 0.9883880615234375,
+        "sum_q16_max": 66147,
+        "sum_q16_mean": 65675.72,
+        "sum_q16_min": 64775
+      },
+      "row_length_n": 64,
+      "rows": 100
+    },
+    "8": {
+      "board_elapsed_seconds": 5.079257011413574,
+      "board_l1_vs_fp": {
+        "board_max_l1": 0.015264975770726222,
+        "board_mean_l1": 0.003772932316876557,
+        "board_median_l1": 0.0024164581212335603,
+        "board_p95_l1": 0.010558026586417479
+      },
+      "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_varn_n8_coprocessor_probs.csv",
+      "board_vs_hls_equivalent": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 232,
+        "cycles_mean": 232.0,
+        "cycles_min": 232,
+        "rows": 100,
+        "sum_prob_max": 1.009918212890625,
+        "sum_prob_mean": 1.001763916015625,
+        "sum_prob_min": 0.9882049560546875,
+        "sum_q16_max": 66186,
+        "sum_q16_mean": 65651.6,
+        "sum_q16_min": 64763
+      },
+      "row_length_n": 8,
+      "rows": 100
+    }
+  },
+  "prepare_summary": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_variable_n_prepare_summary.json",
+  "run_id": "track2_distilgpt2_wikitext_n128_s1000"
+}

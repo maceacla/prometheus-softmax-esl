@@ -1,0 +1,22 @@
+{
+  "test_samples": 11005,
+  "classes": 35,
+  "logit_shape": [
+    11005,
+    35
+  ],
+  "q16_shape": [
+    11005,
+    35
+  ],
+  "q16_min": -1467586,
+  "q16_max": 1133874,
+  "q16_saturation_count": 0,
+  "coprocessor_input_csv": "<release-root>/workloads/classifier/cache/workload_a_coprocessor_inputs.csv",
+  "fp_software_csv": "<release-root>/workloads/classifier/results/workload_a_fp_software_max_probs.csv",
+  "tau_0_7_partial": {
+    "fp_reference": 0.7648341662880509,
+    "rv32im_software": 0.5769195820081781,
+    "rv32im_matched_pwl_recip": 0.7649250340754202
+  }
+}

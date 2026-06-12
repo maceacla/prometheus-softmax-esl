@@ -1,0 +1,62 @@
+# Python/local environments
+.venv*/
+venv/
+__pycache__/
+.pytest_cache/
+.cache/
+*.pyc
+
+# Xilinx/Vivado/Vitis generated output
+.Xil/
+xsim.dir/
+*.runs/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.cache/
+*.log
+*.jou
+*.str
+*.wdb
+*.vcd
+Prometheus_SoC/
+vivado_project/
+generated/
+
+# Compiled firmware and temporary binaries
+*.elf
+*.bin
+*.o
+*.obj
+
+# Raw/generated workload artifacts
+workloads/**/cache/
+workloads/**/artifacts/
+workloads/**/extensions/*/cache/
+workloads/**/extensions/*/artifacts/
+workloads/**/extensions/*/results/*_probs.csv
+*_audit.md
+*_recommendation.md
+*.npy
+*.npz
+*.pt
+*.pth
+
+# Large board replay outputs and pre-submission scratch artifacts
+verification/results/pre_submission_*
+verification/results_pynq_linux/*_raw*.csv
+verification/results_pynq_linux/workload_b_full_causal_raw/
+verification/results_pynq_linux/*.log
+verification/results_jtag_timing_diagnostic/*.log
+
+# Raw datasets and archives
+workloads/**/data/
+workloads/**/datasets/
+*.tar
+*.tar.gz
+*.zip
+
+# OS/editor files
+.DS_Store
+*~
+*.swp

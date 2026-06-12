@@ -1,0 +1,29 @@
+{
+  "exp_lookup": {
+    "clamp_bound_k": 8,
+    "grid": "full Q16.16 grid over [-8, 0]",
+    "grid_points": 524289,
+    "max_relative_error": 0.04026707,
+    "max_relative_error_percent": 4.026707,
+    "worst_point_x": -0.693161011,
+    "worst_point_pwl_exp": 0.5201263427734,
+    "worst_point_double_exp": 0.4999930849567,
+    "mean_relative_error_percent": 1.180095
+  },
+  "reciprocal_lookup": {
+    "segments": 16,
+    "format": "Q2.30 reciprocal with leading-one-normalized Q1.15 mantissa input",
+    "sweep_input": "q16(0.3 * (i + 1))",
+    "normalized_mantissa_range": "[1, 2)",
+    "reconstructed_denominator_range_n2_to_n256": [
+      1.748672,
+      3.964417
+    ],
+    "reconstructed_mantissa_range_n2_to_n256": [
+      1.355682,
+      1.982208
+    ],
+    "coverage_rows_in_range": 128,
+    "coverage_rows_total": 128
+  }
+}

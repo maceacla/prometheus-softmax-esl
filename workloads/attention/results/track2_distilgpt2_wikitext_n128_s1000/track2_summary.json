@@ -1,0 +1,107 @@
+{
+  "architecture": {
+    "activation": "gelu_new",
+    "heads": 12,
+    "hidden_dimension": 768,
+    "layers": 6,
+    "max_position_embeddings": 1024,
+    "model_type": "gpt2",
+    "normalization": "LayerNorm",
+    "parameter_count": 81912576
+  },
+  "artifacts": {
+    "attention_scores_fp32_npy": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/artifacts/attention_scores_fp32.npy",
+    "board_input_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/cache/track2_final_token_coprocessor_inputs.csv",
+    "board_row_metadata_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/artifacts/track2_final_token_row_metadata.csv",
+    "input_ids_npy": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/artifacts/input_ids.npy",
+    "logit_tensors_saved": false
+  },
+  "board_final_token_results": {
+    "board_output_csv": "<release-root>/workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_final_token_coprocessor_probs.csv",
+    "board_vs_hls_equivalent": {
+      "max_abs_q16_diff": 0,
+      "mean_abs_q16_diff": 0.0,
+      "nonzero_q16_diff_count": 0
+    },
+    "coprocessor_output": {
+      "cycles_max": 322,
+      "cycles_mean": 322.0,
+      "cycles_min": 322,
+      "rows": 12000,
+      "sum_prob_max": 1.0095367431640625,
+      "sum_prob_mean": 1.001531052907308,
+      "sum_prob_min": 0.986785888671875,
+      "sum_q16_max": 66161,
+      "sum_q16_mean": 65636.33908333334,
+      "sum_q16_min": 64670
+    },
+    "final_token_board_divergence": {
+      "coprocessor_board_final_token_max_l1": 0.08048181117668605,
+      "coprocessor_board_final_token_mean_l1": 0.03430525947762277,
+      "coprocessor_board_final_token_median_l1": 0.030817094069740432,
+      "coprocessor_board_final_token_p95_l1": 0.07039094638038004
+    }
+  },
+  "causal_mask_handling": "The patched attention never routes masked future positions. For query q, only the valid prefix keys 0..q is normalized; masked future entries remain zero in the probability matrix. The board pilot exports only final-token rows, where the valid prefix length is exactly N=128.",
+  "dataset": "wikitext",
+  "dataset_config": "wikitext-2-raw-v1",
+  "dataset_stats": {
+    "dataset": "wikitext",
+    "dataset_config": "wikitext-2-raw-v1",
+    "nonempty_text_rows_used": 1221,
+    "sequence_build_rule": "concatenate text rows with EOS separators and chunk into fixed contexts",
+    "split": "test",
+    "text_field": "text",
+    "token_count_used": 128000
+  },
+  "divergence_all_valid_prefixes_local": {
+    "coprocessor_equivalent_max_l1": 0.08048181117668605,
+    "coprocessor_equivalent_mean_l1": 0.01662875436925817,
+    "coprocessor_equivalent_median_l1": 0.010881195576240569,
+    "coprocessor_equivalent_p95_l1": 0.04921051378372611,
+    "coprocessor_equivalent_sum_max": 1.010009765625,
+    "coprocessor_equivalent_sum_mean": 1.0019385927816231,
+    "coprocessor_equivalent_sum_min": 0.9867706298828125,
+    "coprocessor_equivalent_valid_rows": 1536000,
+    "software_max_l1": 1.406254111155108,
+    "software_mean_l1": 0.29769406992588576,
+    "software_median_l1": 0.31146240234375006,
+    "software_p95_l1": 0.5343005926918393,
+    "software_sum_max": 1.0,
+    "software_sum_mean": 0.8074497668643792,
+    "software_sum_min": 0.4997711181640625,
+    "software_valid_rows": 1536000
+  },
+  "final_token_board_rows": 12000,
+  "final_token_q16_saturation_count": 0,
+  "heads": 12,
+  "model": "distilgpt2",
+  "run_id": "track2_distilgpt2_wikitext_n128_s1000",
+  "samples": 1000,
+  "score_tensor_shape": [
+    1000,
+    12,
+    128,
+    128
+  ],
+  "selected_layer_index": 3,
+  "selected_layer_prose": "block 4 of 6",
+  "sequence_length_n": 128,
+  "split": "test",
+  "task_metrics": {
+    "coprocessor_equivalent": {
+      "cross_entropy": 4.739244752883911,
+      "perplexity": 114.34780820767482
+    },
+    "fp": {
+      "cross_entropy": 4.740314222335815,
+      "perplexity": 114.47016511226869
+    },
+    "software": {
+      "cross_entropy": 4.750528073310852,
+      "perplexity": 115.64533762183649
+    }
+  },
+  "track": "track2_distilgpt2_lm_perplexity",
+  "valid_causal_rows": 1536000
+}

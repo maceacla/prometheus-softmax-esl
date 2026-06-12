@@ -1,0 +1,3994 @@
+{
+  "aggregate": {
+    "all_bit_exact_vs_matched_pwl_recip": true,
+    "board_elapsed_seconds_sum": 7881.0,
+    "board_max_l1_vs_fp": 0.08048181235790253,
+    "board_mean_l1_vs_fp": 0.016628755256533623,
+    "board_median_l1_vs_fp": 0.010881195776164532,
+    "board_p95_l1_vs_fp": 0.04921051487326622,
+    "cycles_weighted_mean": 276.1015625,
+    "expected_full_causal_rows": 1536000,
+    "full_causal_coverage": true,
+    "max_abs_q16_diff_vs_matched_pwl_recip": 0,
+    "nonzero_q16_diff_count_vs_matched_pwl_recip": 0,
+    "row_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "sum_prob_max": 1.010009765625,
+    "sum_prob_min": 0.9867706298828125,
+    "sum_prob_weighted_mean": 1.0019385927816231,
+    "total_rows": 1536000
+  },
+  "board_runs": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_full_causal_board_runs.json",
+  "per_n": {
+    "1": {
+      "board_elapsed_seconds": 9.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.0,
+        "mean_l1": 0.0,
+        "median_l1": 0.0,
+        "p95_l1": 0.0
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n001_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n001_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 213,
+        "cycles_mean": 213.0,
+        "cycles_min": 213,
+        "rows": 12000,
+        "sum_prob_max": 1.0,
+        "sum_prob_mean": 1.0,
+        "sum_prob_min": 1.0,
+        "sum_q16_max": 65536,
+        "sum_q16_mean": 65536.0,
+        "sum_q16_min": 65536
+      },
+      "row_length_n": 1,
+      "rows": 12000
+    },
+    "10": {
+      "board_elapsed_seconds": 15.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019146974205458526,
+        "mean_l1": 0.004645369778649127,
+        "median_l1": 0.0036392146172049182,
+        "p95_l1": 0.011395067759127001
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n010_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n010_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 236,
+        "cycles_mean": 236.0,
+        "cycles_min": 236,
+        "rows": 12000,
+        "sum_prob_max": 1.0099639892578125,
+        "sum_prob_mean": 1.002134775797526,
+        "sum_prob_min": 0.9880828857421875,
+        "sum_q16_max": 66189,
+        "sum_q16_mean": 65675.90466666667,
+        "sum_q16_min": 64755
+      },
+      "row_length_n": 10,
+      "rows": 12000
+    },
+    "100": {
+      "board_elapsed_seconds": 91.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06286079909982942,
+        "mean_l1": 0.02590838898907712,
+        "median_l1": 0.022015495602981647,
+        "p95_l1": 0.054885734355294875
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n100_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n100_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 301,
+        "cycles_mean": 301.0,
+        "cycles_min": 301,
+        "rows": 12000,
+        "sum_prob_max": 1.009552001953125,
+        "sum_prob_mean": 1.0017674217224122,
+        "sum_prob_min": 0.9871063232421875,
+        "sum_q16_max": 66162,
+        "sum_q16_mean": 65651.82975,
+        "sum_q16_min": 64691
+      },
+      "row_length_n": 100,
+      "rows": 12000
+    },
+    "101": {
+      "board_elapsed_seconds": 92.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06288366506433192,
+        "mean_l1": 0.02603270331396462,
+        "median_l1": 0.02204881754927456,
+        "p95_l1": 0.05507476825237395
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n101_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n101_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 305,
+        "cycles_mean": 305.0,
+        "cycles_min": 305,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0018005523681641,
+        "sum_prob_min": 0.987152099609375,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65654.001,
+        "sum_q16_min": 64694
+      },
+      "row_length_n": 101,
+      "rows": 12000
+    },
+    "102": {
+      "board_elapsed_seconds": 94.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06363529563087679,
+        "mean_l1": 0.026567582045796935,
+        "median_l1": 0.022888874195688,
+        "p95_l1": 0.05575667640619052
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n102_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n102_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 305,
+        "cycles_mean": 305.0,
+        "cycles_min": 305,
+        "rows": 12000,
+        "sum_prob_max": 1.0095977783203125,
+        "sum_prob_mean": 1.0017365684509278,
+        "sum_prob_min": 0.9871826171875,
+        "sum_q16_max": 66165,
+        "sum_q16_mean": 65649.80775,
+        "sum_q16_min": 64696
+      },
+      "row_length_n": 102,
+      "rows": 12000
+    },
+    "103": {
+      "board_elapsed_seconds": 94.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.0640183288965921,
+        "mean_l1": 0.026477237273145382,
+        "median_l1": 0.02290441587717605,
+        "p95_l1": 0.05589667570539989
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n103_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n103_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 305,
+        "cycles_mean": 305.0,
+        "cycles_min": 305,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.001793795267741,
+        "sum_prob_min": 0.9871368408203125,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65653.55816666667,
+        "sum_q16_min": 64693
+      },
+      "row_length_n": 103,
+      "rows": 12000
+    },
+    "104": {
+      "board_elapsed_seconds": 96.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06469688923515737,
+        "mean_l1": 0.02671437849779741,
+        "median_l1": 0.02302563588161426,
+        "p95_l1": 0.05645970078879803
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n104_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n104_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 304,
+        "cycles_mean": 304.0,
+        "cycles_min": 304,
+        "rows": 12000,
+        "sum_prob_max": 1.00970458984375,
+        "sum_prob_mean": 1.001767854054769,
+        "sum_prob_min": 0.98699951171875,
+        "sum_q16_max": 66172,
+        "sum_q16_mean": 65651.85808333334,
+        "sum_q16_min": 64684
+      },
+      "row_length_n": 104,
+      "rows": 12000
+    },
+    "105": {
+      "board_elapsed_seconds": 95.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06560397969437451,
+        "mean_l1": 0.02687060429468932,
+        "median_l1": 0.023049377009271593,
+        "p95_l1": 0.05681768711034494
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n105_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n105_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 308,
+        "cycles_mean": 308.0,
+        "cycles_min": 308,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.0018682810465496,
+        "sum_prob_min": 0.9871063232421875,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65658.43966666667,
+        "sum_q16_min": 64691
+      },
+      "row_length_n": 105,
+      "rows": 12000
+    },
+    "106": {
+      "board_elapsed_seconds": 95.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.0658242787072872,
+        "mean_l1": 0.027254268859770486,
+        "median_l1": 0.023551607045797247,
+        "p95_l1": 0.057522718668608475
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n106_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n106_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 308,
+        "cycles_mean": 308.0,
+        "cycles_min": 308,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.0017589352925618,
+        "sum_prob_min": 0.9871978759765625,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65651.27358333333,
+        "sum_q16_min": 64697
+      },
+      "row_length_n": 106,
+      "rows": 12000
+    },
+    "107": {
+      "board_elapsed_seconds": 98.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06657950996114362,
+        "mean_l1": 0.027598310660168664,
+        "median_l1": 0.024192983375355845,
+        "p95_l1": 0.05800592859098537
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n107_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n107_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 308,
+        "cycles_mean": 308.0,
+        "cycles_min": 308,
+        "rows": 12000,
+        "sum_prob_max": 1.0095367431640625,
+        "sum_prob_mean": 1.0017871055603027,
+        "sum_prob_min": 0.9869842529296875,
+        "sum_q16_max": 66161,
+        "sum_q16_mean": 65653.11975,
+        "sum_q16_min": 64683
+      },
+      "row_length_n": 107,
+      "rows": 12000
+    },
+    "108": {
+      "board_elapsed_seconds": 98.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.0671315560937868,
+        "mean_l1": 0.02801448623238054,
+        "median_l1": 0.024167424112643384,
+        "p95_l1": 0.05883239845156662
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n108_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n108_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 307,
+        "cycles_mean": 307.0,
+        "cycles_min": 307,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0017736600240073,
+        "sum_prob_min": 0.9870452880859375,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65652.23858333334,
+        "sum_q16_min": 64687
+      },
+      "row_length_n": 108,
+      "rows": 12000
+    },
+    "109": {
+      "board_elapsed_seconds": 99.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06780900003164622,
+        "mean_l1": 0.028283662562508822,
+        "median_l1": 0.02461834346534502,
+        "p95_l1": 0.05941728448886228
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n109_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n109_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 311,
+        "cycles_mean": 311.0,
+        "cycles_min": 311,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.001732603708903,
+        "sum_prob_min": 0.987091064453125,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65649.54791666666,
+        "sum_q16_min": 64690
+      },
+      "row_length_n": 109,
+      "rows": 12000
+    },
+    "11": {
+      "board_elapsed_seconds": 16.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019303088343825846,
+        "mean_l1": 0.004771718271573281,
+        "median_l1": 0.0038955989638147772,
+        "p95_l1": 0.011331859310490171
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n011_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n011_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 236,
+        "cycles_mean": 236.0,
+        "cycles_min": 236,
+        "rows": 12000,
+        "sum_prob_max": 1.0099639892578125,
+        "sum_prob_mean": 1.0021167373657227,
+        "sum_prob_min": 0.988037109375,
+        "sum_q16_max": 66189,
+        "sum_q16_mean": 65674.7225,
+        "sum_q16_min": 64752
+      },
+      "row_length_n": 11,
+      "rows": 12000
+    },
+    "110": {
+      "board_elapsed_seconds": 99.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06842834671320226,
+        "mean_l1": 0.02832238660708024,
+        "median_l1": 0.024539352216199527,
+        "p95_l1": 0.059740663893415154
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n110_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n110_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 311,
+        "cycles_mean": 311.0,
+        "cycles_min": 311,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0017778663635253,
+        "sum_prob_min": 0.9870147705078125,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65652.51425,
+        "sum_q16_min": 64685
+      },
+      "row_length_n": 110,
+      "rows": 12000
+    },
+    "111": {
+      "board_elapsed_seconds": 99.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06911485396539471,
+        "mean_l1": 0.028859110944680688,
+        "median_l1": 0.02514633488750511,
+        "p95_l1": 0.060824186583753444
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n111_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n111_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 311,
+        "cycles_mean": 311.0,
+        "cycles_min": 311,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.0016676953633625,
+        "sum_prob_min": 0.987060546875,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65645.29408333333,
+        "sum_q16_min": 64688
+      },
+      "row_length_n": 111,
+      "rows": 12000
+    },
+    "112": {
+      "board_elapsed_seconds": 103.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.0702634233574668,
+        "mean_l1": 0.029122737964848076,
+        "median_l1": 0.02518426133463568,
+        "p95_l1": 0.06124440173437058
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n112_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n112_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 310,
+        "cycles_mean": 310.0,
+        "cycles_min": 310,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0016979967753092,
+        "sum_prob_min": 0.987060546875,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65647.27991666667,
+        "sum_q16_min": 64688
+      },
+      "row_length_n": 112,
+      "rows": 12000
+    },
+    "113": {
+      "board_elapsed_seconds": 104.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07034870694170296,
+        "mean_l1": 0.0292803281828249,
+        "median_l1": 0.02553309760333459,
+        "p95_l1": 0.06127343711035235
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n113_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n113_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 314,
+        "cycles_mean": 314.0,
+        "cycles_min": 314,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.0017162844340006,
+        "sum_prob_min": 0.987060546875,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65648.47841666666,
+        "sum_q16_min": 64688
+      },
+      "row_length_n": 113,
+      "rows": 12000
+    },
+    "114": {
+      "board_elapsed_seconds": 103.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07134244238102681,
+        "mean_l1": 0.02966809074768755,
+        "median_l1": 0.02605613457448633,
+        "p95_l1": 0.06217313087757265
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n114_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n114_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 314,
+        "cycles_mean": 314.0,
+        "cycles_min": 314,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0016943244934082,
+        "sum_prob_min": 0.9869842529296875,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65647.03925,
+        "sum_q16_min": 64683
+      },
+      "row_length_n": 114,
+      "rows": 12000
+    },
+    "115": {
+      "board_elapsed_seconds": 102.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07213182916539604,
+        "mean_l1": 0.02998367894798497,
+        "median_l1": 0.02624618480806058,
+        "p95_l1": 0.06271061938827871
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n115_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n115_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 314,
+        "cycles_mean": 314.0,
+        "cycles_min": 314,
+        "rows": 12000,
+        "sum_prob_max": 1.0095977783203125,
+        "sum_prob_mean": 1.0017098960876465,
+        "sum_prob_min": 0.987030029296875,
+        "sum_q16_max": 66165,
+        "sum_q16_mean": 65648.05975,
+        "sum_q16_min": 64686
+      },
+      "row_length_n": 115,
+      "rows": 12000
+    },
+    "116": {
+      "board_elapsed_seconds": 104.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07302721255244979,
+        "mean_l1": 0.029986828368844396,
+        "median_l1": 0.02609178828575626,
+        "p95_l1": 0.0633123335272682
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n116_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n116_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 313,
+        "cycles_mean": 313.0,
+        "cycles_min": 313,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.0017602729797364,
+        "sum_prob_min": 0.986968994140625,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65651.36125,
+        "sum_q16_min": 64682
+      },
+      "row_length_n": 116,
+      "rows": 12000
+    },
+    "117": {
+      "board_elapsed_seconds": 105.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07370061996659959,
+        "mean_l1": 0.03024628698417612,
+        "median_l1": 0.026703321993737955,
+        "p95_l1": 0.06333599763672978
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n117_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n117_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 317,
+        "cycles_mean": 317.0,
+        "cycles_min": 317,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.0017203483581543,
+        "sum_prob_min": 0.9868927001953125,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65648.74475,
+        "sum_q16_min": 64677
+      },
+      "row_length_n": 117,
+      "rows": 12000
+    },
+    "118": {
+      "board_elapsed_seconds": 106.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07373298292359408,
+        "mean_l1": 0.030614295370886235,
+        "median_l1": 0.026950610648935603,
+        "p95_l1": 0.06419958290792889
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n118_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n118_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 317,
+        "cycles_mean": 317.0,
+        "cycles_min": 317,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.0017104721069336,
+        "sum_prob_min": 0.9869537353515625,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65648.0975,
+        "sum_q16_min": 64681
+      },
+      "row_length_n": 118,
+      "rows": 12000
+    },
+    "119": {
+      "board_elapsed_seconds": 109.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07494944020796765,
+        "mean_l1": 0.031245290974894636,
+        "median_l1": 0.02757121264318888,
+        "p95_l1": 0.06495692200861079
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n119_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n119_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 317,
+        "cycles_mean": 317.0,
+        "cycles_min": 317,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0016660512288411,
+        "sum_prob_min": 0.9869384765625,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65645.18633333333,
+        "sum_q16_min": 64680
+      },
+      "row_length_n": 119,
+      "rows": 12000
+    },
+    "12": {
+      "board_elapsed_seconds": 17.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.0202562142124599,
+        "mean_l1": 0.005002674508081852,
+        "median_l1": 0.004149724356339648,
+        "p95_l1": 0.011575161878251512
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n012_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n012_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 235,
+        "cycles_mean": 235.0,
+        "cycles_min": 235,
+        "rows": 12000,
+        "sum_prob_max": 1.00994873046875,
+        "sum_prob_mean": 1.0021848627726238,
+        "sum_prob_min": 0.988037109375,
+        "sum_q16_max": 66188,
+        "sum_q16_mean": 65679.18716666667,
+        "sum_q16_min": 64752
+      },
+      "row_length_n": 12,
+      "rows": 12000
+    },
+    "120": {
+      "board_elapsed_seconds": 108.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07481913040921462,
+        "mean_l1": 0.03147461446571692,
+        "median_l1": 0.02778556122487206,
+        "p95_l1": 0.0656587377827556
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n120_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n120_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 316,
+        "cycles_mean": 316.0,
+        "cycles_min": 316,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.001662446339925,
+        "sum_prob_min": 0.986846923828125,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65644.95008333333,
+        "sum_q16_min": 64674
+      },
+      "row_length_n": 120,
+      "rows": 12000
+    },
+    "121": {
+      "board_elapsed_seconds": 109.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07601792269533225,
+        "mean_l1": 0.03188831956385241,
+        "median_l1": 0.02802079849760735,
+        "p95_l1": 0.06622356175756634
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n121_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n121_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 320,
+        "cycles_mean": 320.0,
+        "cycles_min": 320,
+        "rows": 12000,
+        "sum_prob_max": 1.00958251953125,
+        "sum_prob_mean": 1.0015898424784342,
+        "sum_prob_min": 0.9869842529296875,
+        "sum_q16_max": 66164,
+        "sum_q16_mean": 65640.19191666666,
+        "sum_q16_min": 64683
+      },
+      "row_length_n": 121,
+      "rows": 12000
+    },
+    "122": {
+      "board_elapsed_seconds": 108.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07626967036593721,
+        "mean_l1": 0.0320064582403141,
+        "median_l1": 0.028207746253527934,
+        "p95_l1": 0.06722345181442503
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n122_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n122_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 320,
+        "cycles_mean": 320.0,
+        "cycles_min": 320,
+        "rows": 12000,
+        "sum_prob_max": 1.00970458984375,
+        "sum_prob_mean": 1.0016536229451498,
+        "sum_prob_min": 0.9868927001953125,
+        "sum_q16_max": 66172,
+        "sum_q16_mean": 65644.37183333334,
+        "sum_q16_min": 64677
+      },
+      "row_length_n": 122,
+      "rows": 12000
+    },
+    "123": {
+      "board_elapsed_seconds": 110.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07745204760863378,
+        "mean_l1": 0.032265953075016146,
+        "median_l1": 0.028685467610470528,
+        "p95_l1": 0.06744958010307872
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n123_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n123_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 320,
+        "cycles_mean": 320.0,
+        "cycles_min": 320,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.0016644655863445,
+        "sum_prob_min": 0.9868927001953125,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65645.08241666667,
+        "sum_q16_min": 64677
+      },
+      "row_length_n": 123,
+      "rows": 12000
+    },
+    "124": {
+      "board_elapsed_seconds": 110.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07733902962169414,
+        "mean_l1": 0.03233956880377455,
+        "median_l1": 0.02849736406687728,
+        "p95_l1": 0.06762050542144005
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n124_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n124_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 319,
+        "cycles_mean": 319.0,
+        "cycles_min": 319,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.001682351430257,
+        "sum_prob_min": 0.9867706298828125,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65646.25458333333,
+        "sum_q16_min": 64669
+      },
+      "row_length_n": 124,
+      "rows": 12000
+    },
+    "125": {
+      "board_elapsed_seconds": 114.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07800625006909256,
+        "mean_l1": 0.03306980688829563,
+        "median_l1": 0.029369538357261138,
+        "p95_l1": 0.06850846558935825
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n125_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n125_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 323,
+        "cycles_mean": 323.0,
+        "cycles_min": 323,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.0016624984741211,
+        "sum_prob_min": 0.98681640625,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65644.9535,
+        "sum_q16_min": 64672
+      },
+      "row_length_n": 125,
+      "rows": 12000
+    },
+    "126": {
+      "board_elapsed_seconds": 113.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07847145432256078,
+        "mean_l1": 0.033554201475787686,
+        "median_l1": 0.03014527413412734,
+        "p95_l1": 0.06894148000745648
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n126_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n126_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 323,
+        "cycles_mean": 323.0,
+        "cycles_min": 323,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.001590244293213,
+        "sum_prob_min": 0.9868927001953125,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65640.21825,
+        "sum_q16_min": 64677
+      },
+      "row_length_n": 126,
+      "rows": 12000
+    },
+    "127": {
+      "board_elapsed_seconds": 113.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.07927741493361169,
+        "mean_l1": 0.033839411527740365,
+        "median_l1": 0.030431789324633248,
+        "p95_l1": 0.06979759701325564
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n127_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n127_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 323,
+        "cycles_mean": 323.0,
+        "cycles_min": 323,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.0016351572672526,
+        "sum_prob_min": 0.9870147705078125,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65643.16166666667,
+        "sum_q16_min": 64685
+      },
+      "row_length_n": 127,
+      "rows": 12000
+    },
+    "128": {
+      "board_elapsed_seconds": 114.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.08048181117668605,
+        "mean_l1": 0.03430525947762277,
+        "median_l1": 0.030817094069740432,
+        "p95_l1": 0.07039094638038004
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n128_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n128_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 322,
+        "cycles_mean": 322.0,
+        "cycles_min": 322,
+        "rows": 12000,
+        "sum_prob_max": 1.0095367431640625,
+        "sum_prob_mean": 1.001531052907308,
+        "sum_prob_min": 0.986785888671875,
+        "sum_q16_max": 66161,
+        "sum_q16_mean": 65636.33908333334,
+        "sum_q16_min": 64670
+      },
+      "row_length_n": 128,
+      "rows": 12000
+    },
+    "13": {
+      "board_elapsed_seconds": 18.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019994955441887084,
+        "mean_l1": 0.005135231018354179,
+        "median_l1": 0.004289769506934797,
+        "p95_l1": 0.011516775022996237
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n013_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n013_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 239,
+        "cycles_mean": 239.0,
+        "cycles_min": 239,
+        "rows": 12000,
+        "sum_prob_max": 1.0099639892578125,
+        "sum_prob_mean": 1.002249252319336,
+        "sum_prob_min": 0.9880523681640625,
+        "sum_q16_max": 66189,
+        "sum_q16_mean": 65683.407,
+        "sum_q16_min": 64753
+      },
+      "row_length_n": 13,
+      "rows": 12000
+    },
+    "14": {
+      "board_elapsed_seconds": 19.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019855165655953088,
+        "mean_l1": 0.005340621329487356,
+        "median_l1": 0.004749400087616538,
+        "p95_l1": 0.011610144823130058
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n014_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n014_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 239,
+        "cycles_mean": 239.0,
+        "cycles_min": 239,
+        "rows": 12000,
+        "sum_prob_max": 1.0099639892578125,
+        "sum_prob_mean": 1.0022929496765136,
+        "sum_prob_min": 0.988037109375,
+        "sum_q16_max": 66189,
+        "sum_q16_mean": 65686.27075,
+        "sum_q16_min": 64752
+      },
+      "row_length_n": 14,
+      "rows": 12000
+    },
+    "15": {
+      "board_elapsed_seconds": 20.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02006335885430595,
+        "mean_l1": 0.005406306468131052,
+        "median_l1": 0.0049717798122651926,
+        "p95_l1": 0.011558303302992193
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n015_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n015_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 239,
+        "cycles_mean": 239.0,
+        "cycles_min": 239,
+        "rows": 12000,
+        "sum_prob_max": 1.00994873046875,
+        "sum_prob_mean": 1.0022207056681316,
+        "sum_prob_min": 0.988006591796875,
+        "sum_q16_max": 66188,
+        "sum_q16_mean": 65681.53616666667,
+        "sum_q16_min": 64750
+      },
+      "row_length_n": 15,
+      "rows": 12000
+    },
+    "16": {
+      "board_elapsed_seconds": 21.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019562894293834836,
+        "mean_l1": 0.0055712611561463884,
+        "median_l1": 0.005337840357920001,
+        "p95_l1": 0.011786460134417696
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n016_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n016_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 238,
+        "cycles_mean": 238.0,
+        "cycles_min": 238,
+        "rows": 12000,
+        "sum_prob_max": 1.0099334716796875,
+        "sum_prob_mean": 1.0022497787475586,
+        "sum_prob_min": 0.9880218505859375,
+        "sum_q16_max": 66187,
+        "sum_q16_mean": 65683.4415,
+        "sum_q16_min": 64751
+      },
+      "row_length_n": 16,
+      "rows": 12000
+    },
+    "17": {
+      "board_elapsed_seconds": 22.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02078428040033813,
+        "mean_l1": 0.005672440165318702,
+        "median_l1": 0.005553188903961566,
+        "p95_l1": 0.011804078134018898
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n017_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n017_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 242,
+        "cycles_mean": 242.0,
+        "cycles_min": 242,
+        "rows": 12000,
+        "sum_prob_max": 1.0099334716796875,
+        "sum_prob_mean": 1.0022407646179199,
+        "sum_prob_min": 0.9879913330078125,
+        "sum_q16_max": 66187,
+        "sum_q16_mean": 65682.85075,
+        "sum_q16_min": 64749
+      },
+      "row_length_n": 17,
+      "rows": 12000
+    },
+    "18": {
+      "board_elapsed_seconds": 23.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019705108854070116,
+        "mean_l1": 0.005830845807210838,
+        "median_l1": 0.0058041093986086435,
+        "p95_l1": 0.011680496549226161
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n018_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n018_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 242,
+        "cycles_mean": 242.0,
+        "cycles_min": 242,
+        "rows": 12000,
+        "sum_prob_max": 1.0099334716796875,
+        "sum_prob_mean": 1.0022260767618816,
+        "sum_prob_min": 0.9880218505859375,
+        "sum_q16_max": 66187,
+        "sum_q16_mean": 65681.88816666667,
+        "sum_q16_min": 64751
+      },
+      "row_length_n": 18,
+      "rows": 12000
+    },
+    "19": {
+      "board_elapsed_seconds": 23.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019391572147691563,
+        "mean_l1": 0.006010244885252985,
+        "median_l1": 0.005942134638399998,
+        "p95_l1": 0.011981793826361697
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n019_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n019_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 242,
+        "cycles_mean": 242.0,
+        "cycles_min": 242,
+        "rows": 12000,
+        "sum_prob_max": 1.009918212890625,
+        "sum_prob_mean": 1.0022468439737955,
+        "sum_prob_min": 0.9879913330078125,
+        "sum_q16_max": 66186,
+        "sum_q16_mean": 65683.24916666666,
+        "sum_q16_min": 64749
+      },
+      "row_length_n": 19,
+      "rows": 12000
+    },
+    "2": {
+      "board_elapsed_seconds": 9.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.018278258350088894,
+        "mean_l1": 0.0011259594500752407,
+        "median_l1": 0.0007629394531250347,
+        "p95_l1": 0.004056280436091459
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n002_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n002_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 229,
+        "cycles_mean": 229.0,
+        "cycles_min": 229,
+        "rows": 12000,
+        "sum_prob_max": 1.0099945068359375,
+        "sum_prob_mean": 1.0006931660970053,
+        "sum_prob_min": 0.9883270263671875,
+        "sum_q16_max": 66191,
+        "sum_q16_mean": 65581.42733333334,
+        "sum_q16_min": 64771
+      },
+      "row_length_n": 2,
+      "rows": 12000
+    },
+    "20": {
+      "board_elapsed_seconds": 24.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02055884370892909,
+        "mean_l1": 0.006153926881546881,
+        "median_l1": 0.006038555637613015,
+        "p95_l1": 0.011975722627073254
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n020_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n020_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 241,
+        "cycles_mean": 241.0,
+        "cycles_min": 241,
+        "rows": 12000,
+        "sum_prob_max": 1.009918212890625,
+        "sum_prob_mean": 1.0022512804667154,
+        "sum_prob_min": 0.9879913330078125,
+        "sum_q16_max": 66186,
+        "sum_q16_mean": 65683.53991666666,
+        "sum_q16_min": 64749
+      },
+      "row_length_n": 20,
+      "rows": 12000
+    },
+    "21": {
+      "board_elapsed_seconds": 25.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02033862958128657,
+        "mean_l1": 0.006272628657272286,
+        "median_l1": 0.006106239226886766,
+        "p95_l1": 0.012072684844672535
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n021_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n021_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 245,
+        "cycles_mean": 245.0,
+        "cycles_min": 245,
+        "rows": 12000,
+        "sum_prob_max": 1.0098724365234375,
+        "sum_prob_mean": 1.00222212600708,
+        "sum_prob_min": 0.98797607421875,
+        "sum_q16_max": 66183,
+        "sum_q16_mean": 65681.62925,
+        "sum_q16_min": 64748
+      },
+      "row_length_n": 21,
+      "rows": 12000
+    },
+    "22": {
+      "board_elapsed_seconds": 26.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.01976035938844544,
+        "mean_l1": 0.006474644423956505,
+        "median_l1": 0.006402875723381144,
+        "p95_l1": 0.012300944653368853
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n022_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n022_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 245,
+        "cycles_mean": 245.0,
+        "cycles_min": 245,
+        "rows": 12000,
+        "sum_prob_max": 1.0099029541015625,
+        "sum_prob_mean": 1.00222611618042,
+        "sum_prob_min": 0.9879608154296875,
+        "sum_q16_max": 66185,
+        "sum_q16_mean": 65681.89075,
+        "sum_q16_min": 64747
+      },
+      "row_length_n": 22,
+      "rows": 12000
+    },
+    "23": {
+      "board_elapsed_seconds": 27.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02056516608313982,
+        "mean_l1": 0.006654575193201289,
+        "median_l1": 0.006676408135098073,
+        "p95_l1": 0.01254695824804377
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n023_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n023_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 245,
+        "cycles_mean": 245.0,
+        "cycles_min": 245,
+        "rows": 12000,
+        "sum_prob_max": 1.0098876953125,
+        "sum_prob_mean": 1.0022663230895996,
+        "sum_prob_min": 0.9879608154296875,
+        "sum_q16_max": 66184,
+        "sum_q16_mean": 65684.52575,
+        "sum_q16_min": 64747
+      },
+      "row_length_n": 23,
+      "rows": 12000
+    },
+    "24": {
+      "board_elapsed_seconds": 27.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.020769579244128977,
+        "mean_l1": 0.0067772732247627565,
+        "median_l1": 0.00680593008654044,
+        "p95_l1": 0.012825327724798169
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n024_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n024_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 244,
+        "cycles_mean": 244.0,
+        "cycles_min": 244,
+        "rows": 12000,
+        "sum_prob_max": 1.0098876953125,
+        "sum_prob_mean": 1.0021921730041503,
+        "sum_prob_min": 0.9879302978515625,
+        "sum_q16_max": 66184,
+        "sum_q16_mean": 65679.66625,
+        "sum_q16_min": 64745
+      },
+      "row_length_n": 24,
+      "rows": 12000
+    },
+    "25": {
+      "board_elapsed_seconds": 28.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.020708369992862713,
+        "mean_l1": 0.006944902400957229,
+        "median_l1": 0.007032589191900457,
+        "p95_l1": 0.013067999790492479
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n025_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n025_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 248,
+        "cycles_mean": 248.0,
+        "cycles_min": 248,
+        "rows": 12000,
+        "sum_prob_max": 1.009857177734375,
+        "sum_prob_mean": 1.0022335408528646,
+        "sum_prob_min": 0.9879302978515625,
+        "sum_q16_max": 66182,
+        "sum_q16_mean": 65682.37733333334,
+        "sum_q16_min": 64745
+      },
+      "row_length_n": 25,
+      "rows": 12000
+    },
+    "26": {
+      "board_elapsed_seconds": 29.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.021107773638183735,
+        "mean_l1": 0.007134415354790941,
+        "median_l1": 0.0072210044846919815,
+        "p95_l1": 0.013330159543120996
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n026_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n026_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 248,
+        "cycles_mean": 248.0,
+        "cycles_min": 248,
+        "rows": 12000,
+        "sum_prob_max": 1.0098724365234375,
+        "sum_prob_mean": 1.00228165435791,
+        "sum_prob_min": 0.9879302978515625,
+        "sum_q16_max": 66183,
+        "sum_q16_mean": 65685.5305,
+        "sum_q16_min": 64745
+      },
+      "row_length_n": 26,
+      "rows": 12000
+    },
+    "27": {
+      "board_elapsed_seconds": 30.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.021182255921989492,
+        "mean_l1": 0.007335511911302648,
+        "median_l1": 0.007396453999214654,
+        "p95_l1": 0.013697623435917872
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n027_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n027_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 248,
+        "cycles_mean": 248.0,
+        "cycles_min": 248,
+        "rows": 12000,
+        "sum_prob_max": 1.0098724365234375,
+        "sum_prob_mean": 1.002298745473226,
+        "sum_prob_min": 0.9879150390625,
+        "sum_q16_max": 66183,
+        "sum_q16_mean": 65686.65058333334,
+        "sum_q16_min": 64744
+      },
+      "row_length_n": 27,
+      "rows": 12000
+    },
+    "28": {
+      "board_elapsed_seconds": 31.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.022064824712334546,
+        "mean_l1": 0.007513345379382927,
+        "median_l1": 0.007468531169107254,
+        "p95_l1": 0.014251460817611257
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n028_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n028_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 247,
+        "cycles_mean": 247.0,
+        "cycles_min": 247,
+        "rows": 12000,
+        "sum_prob_max": 1.0098419189453125,
+        "sum_prob_mean": 1.0021244316101074,
+        "sum_prob_min": 0.9878997802734375,
+        "sum_q16_max": 66181,
+        "sum_q16_mean": 65675.22675,
+        "sum_q16_min": 64743
+      },
+      "row_length_n": 28,
+      "rows": 12000
+    },
+    "29": {
+      "board_elapsed_seconds": 32.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.021119924804187284,
+        "mean_l1": 0.007658949965620806,
+        "median_l1": 0.007586091263307296,
+        "p95_l1": 0.014543482921881946
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n029_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n029_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 251,
+        "cycles_mean": 251.0,
+        "cycles_min": 251,
+        "rows": 12000,
+        "sum_prob_max": 1.0098419189453125,
+        "sum_prob_mean": 1.0022393646240235,
+        "sum_prob_min": 0.9878997802734375,
+        "sum_q16_max": 66181,
+        "sum_q16_mean": 65682.759,
+        "sum_q16_min": 64743
+      },
+      "row_length_n": 29,
+      "rows": 12000
+    },
+    "3": {
+      "board_elapsed_seconds": 9.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019768721081352802,
+        "mean_l1": 0.0024317719802055674,
+        "median_l1": 0.0009002685546873343,
+        "p95_l1": 0.009399414062499922
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n003_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n003_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 229,
+        "cycles_mean": 229.0,
+        "cycles_min": 229,
+        "rows": 12000,
+        "sum_prob_max": 1.010009765625,
+        "sum_prob_mean": 1.001236654917399,
+        "sum_prob_min": 0.988128662109375,
+        "sum_q16_max": 66192,
+        "sum_q16_mean": 65617.04541666666,
+        "sum_q16_min": 64758
+      },
+      "row_length_n": 3,
+      "rows": 12000
+    },
+    "30": {
+      "board_elapsed_seconds": 33.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.021545636276856683,
+        "mean_l1": 0.007854499551875307,
+        "median_l1": 0.007715910981135575,
+        "p95_l1": 0.01499777665244674
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n030_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n030_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 251,
+        "cycles_mean": 251.0,
+        "cycles_min": 251,
+        "rows": 12000,
+        "sum_prob_max": 1.009857177734375,
+        "sum_prob_mean": 1.00216370900472,
+        "sum_prob_min": 0.9879150390625,
+        "sum_q16_max": 66182,
+        "sum_q16_mean": 65677.80083333333,
+        "sum_q16_min": 64744
+      },
+      "row_length_n": 30,
+      "rows": 12000
+    },
+    "31": {
+      "board_elapsed_seconds": 34.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02278331404598221,
+        "mean_l1": 0.008038734974673223,
+        "median_l1": 0.007791275284965458,
+        "p95_l1": 0.015550025812930487
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n031_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n031_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 251,
+        "cycles_mean": 251.0,
+        "cycles_min": 251,
+        "rows": 12000,
+        "sum_prob_max": 1.0098419189453125,
+        "sum_prob_mean": 1.0022158559163412,
+        "sum_prob_min": 0.9878692626953125,
+        "sum_q16_max": 66181,
+        "sum_q16_mean": 65681.21833333334,
+        "sum_q16_min": 64741
+      },
+      "row_length_n": 31,
+      "rows": 12000
+    },
+    "32": {
+      "board_elapsed_seconds": 34.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.022488180802026064,
+        "mean_l1": 0.008242460292920325,
+        "median_l1": 0.00788766741974769,
+        "p95_l1": 0.015879571419994673
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n032_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n032_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 250,
+        "cycles_mean": 250.0,
+        "cycles_min": 250,
+        "rows": 12000,
+        "sum_prob_max": 1.00982666015625,
+        "sum_prob_mean": 1.0022262001037598,
+        "sum_prob_min": 0.987884521484375,
+        "sum_q16_max": 66180,
+        "sum_q16_mean": 65681.89625,
+        "sum_q16_min": 64742
+      },
+      "row_length_n": 32,
+      "rows": 12000
+    },
+    "33": {
+      "board_elapsed_seconds": 35.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.021143971577232558,
+        "mean_l1": 0.008366628957143707,
+        "median_l1": 0.008018965061717087,
+        "p95_l1": 0.016020000911770606
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n033_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n033_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 254,
+        "cycles_mean": 254.0,
+        "cycles_min": 254,
+        "rows": 12000,
+        "sum_prob_max": 1.00982666015625,
+        "sum_prob_mean": 1.002211519877116,
+        "sum_prob_min": 0.9878387451171875,
+        "sum_q16_max": 66180,
+        "sum_q16_mean": 65680.93416666667,
+        "sum_q16_min": 64739
+      },
+      "row_length_n": 33,
+      "rows": 12000
+    },
+    "34": {
+      "board_elapsed_seconds": 36.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.023933252706059137,
+        "mean_l1": 0.008563418985205394,
+        "median_l1": 0.008073719121939996,
+        "p95_l1": 0.016630495346176385
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n034_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n034_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 254,
+        "cycles_mean": 254.0,
+        "cycles_min": 254,
+        "rows": 12000,
+        "sum_prob_max": 1.0098114013671875,
+        "sum_prob_mean": 1.002207928975423,
+        "sum_prob_min": 0.987884521484375,
+        "sum_q16_max": 66179,
+        "sum_q16_mean": 65680.69883333333,
+        "sum_q16_min": 64742
+      },
+      "row_length_n": 34,
+      "rows": 12000
+    },
+    "35": {
+      "board_elapsed_seconds": 38.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.022073779169751073,
+        "mean_l1": 0.008823855414806339,
+        "median_l1": 0.008386514410760874,
+        "p95_l1": 0.01718815319562948
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n035_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n035_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 254,
+        "cycles_mean": 254.0,
+        "cycles_min": 254,
+        "rows": 12000,
+        "sum_prob_max": 1.009796142578125,
+        "sum_prob_mean": 1.0021381034851073,
+        "sum_prob_min": 0.987823486328125,
+        "sum_q16_max": 66178,
+        "sum_q16_mean": 65676.12275,
+        "sum_q16_min": 64738
+      },
+      "row_length_n": 35,
+      "rows": 12000
+    },
+    "36": {
+      "board_elapsed_seconds": 37.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02270928337624462,
+        "mean_l1": 0.00906009759319171,
+        "median_l1": 0.008548119373307902,
+        "p95_l1": 0.017888187903743597
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n036_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n036_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 253,
+        "cycles_mean": 253.0,
+        "cycles_min": 253,
+        "rows": 12000,
+        "sum_prob_max": 1.0098114013671875,
+        "sum_prob_mean": 1.0021979637145997,
+        "sum_prob_min": 0.987823486328125,
+        "sum_q16_max": 66179,
+        "sum_q16_mean": 65680.04575,
+        "sum_q16_min": 64738
+      },
+      "row_length_n": 36,
+      "rows": 12000
+    },
+    "37": {
+      "board_elapsed_seconds": 38.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02271218568418906,
+        "mean_l1": 0.009238055050746544,
+        "median_l1": 0.00861445753412304,
+        "p95_l1": 0.018424482513981225
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n037_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n037_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 257,
+        "cycles_mean": 257.0,
+        "cycles_min": 257,
+        "rows": 12000,
+        "sum_prob_max": 1.0097808837890625,
+        "sum_prob_mean": 1.00220192082723,
+        "sum_prob_min": 0.98785400390625,
+        "sum_q16_max": 66177,
+        "sum_q16_mean": 65680.30508333334,
+        "sum_q16_min": 64740
+      },
+      "row_length_n": 37,
+      "rows": 12000
+    },
+    "38": {
+      "board_elapsed_seconds": 39.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.023648083989309215,
+        "mean_l1": 0.00946646870509291,
+        "median_l1": 0.008723961340142286,
+        "p95_l1": 0.01885863675968958
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n038_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n038_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 257,
+        "cycles_mean": 257.0,
+        "cycles_min": 257,
+        "rows": 12000,
+        "sum_prob_max": 1.009796142578125,
+        "sum_prob_mean": 1.0022552579243977,
+        "sum_prob_min": 0.98785400390625,
+        "sum_q16_max": 66178,
+        "sum_q16_mean": 65683.80058333333,
+        "sum_q16_min": 64740
+      },
+      "row_length_n": 38,
+      "rows": 12000
+    },
+    "39": {
+      "board_elapsed_seconds": 40.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.023631225795415215,
+        "mean_l1": 0.00958564798402687,
+        "median_l1": 0.008799968000785387,
+        "p95_l1": 0.01918425964303564
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n039_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n039_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 257,
+        "cycles_mean": 257.0,
+        "cycles_min": 257,
+        "rows": 12000,
+        "sum_prob_max": 1.0097808837890625,
+        "sum_prob_mean": 1.0021453552246093,
+        "sum_prob_min": 0.9878082275390625,
+        "sum_q16_max": 66177,
+        "sum_q16_mean": 65676.598,
+        "sum_q16_min": 64737
+      },
+      "row_length_n": 39,
+      "rows": 12000
+    },
+    "4": {
+      "board_elapsed_seconds": 11.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02035209962948581,
+        "mean_l1": 0.0029540881342525875,
+        "median_l1": 0.0012359619140625625,
+        "p95_l1": 0.009841918945312457
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n004_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n004_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 229,
+        "cycles_mean": 229.0,
+        "cycles_min": 229,
+        "rows": 12000,
+        "sum_prob_max": 1.010009765625,
+        "sum_prob_mean": 1.0014574190775554,
+        "sum_prob_min": 0.98809814453125,
+        "sum_q16_max": 66192,
+        "sum_q16_mean": 65631.51341666667,
+        "sum_q16_min": 64756
+      },
+      "row_length_n": 4,
+      "rows": 12000
+    },
+    "40": {
+      "board_elapsed_seconds": 41.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02408416577822602,
+        "mean_l1": 0.009917612630904826,
+        "median_l1": 0.009018023366961767,
+        "p95_l1": 0.02011842263437904
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n040_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n040_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 256,
+        "cycles_mean": 256.0,
+        "cycles_min": 256,
+        "rows": 12000,
+        "sum_prob_max": 1.009796142578125,
+        "sum_prob_mean": 1.0021362482706706,
+        "sum_prob_min": 0.987823486328125,
+        "sum_q16_max": 66178,
+        "sum_q16_mean": 65676.00116666667,
+        "sum_q16_min": 64738
+      },
+      "row_length_n": 40,
+      "rows": 12000
+    },
+    "41": {
+      "board_elapsed_seconds": 42.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.026347304802036002,
+        "mean_l1": 0.010023802611659926,
+        "median_l1": 0.009004961444331012,
+        "p95_l1": 0.02049984243672047
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n041_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n041_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 260,
+        "cycles_mean": 260.0,
+        "cycles_min": 260,
+        "rows": 12000,
+        "sum_prob_max": 1.009765625,
+        "sum_prob_mean": 1.0021874275207519,
+        "sum_prob_min": 0.98785400390625,
+        "sum_q16_max": 66176,
+        "sum_q16_mean": 65679.35525,
+        "sum_q16_min": 64740
+      },
+      "row_length_n": 41,
+      "rows": 12000
+    },
+    "42": {
+      "board_elapsed_seconds": 43.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.025736730640972916,
+        "mean_l1": 0.010221358086348218,
+        "median_l1": 0.00909832078739864,
+        "p95_l1": 0.02089583907032829
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n042_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n042_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 260,
+        "cycles_mean": 260.0,
+        "cycles_min": 260,
+        "rows": 12000,
+        "sum_prob_max": 1.0097503662109375,
+        "sum_prob_mean": 1.0021669158935547,
+        "sum_prob_min": 0.98779296875,
+        "sum_q16_max": 66175,
+        "sum_q16_mean": 65678.011,
+        "sum_q16_min": 64736
+      },
+      "row_length_n": 42,
+      "rows": 12000
+    },
+    "43": {
+      "board_elapsed_seconds": 43.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.026067412638970756,
+        "mean_l1": 0.010531284480553014,
+        "median_l1": 0.009163610840020474,
+        "p95_l1": 0.021546420190251395
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n043_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n043_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 260,
+        "cycles_mean": 260.0,
+        "cycles_min": 260,
+        "rows": 12000,
+        "sum_prob_max": 1.0097503662109375,
+        "sum_prob_mean": 1.0021770629882814,
+        "sum_prob_min": 0.9877471923828125,
+        "sum_q16_max": 66175,
+        "sum_q16_mean": 65678.676,
+        "sum_q16_min": 64733
+      },
+      "row_length_n": 43,
+      "rows": 12000
+    },
+    "44": {
+      "board_elapsed_seconds": 44.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02657061139084532,
+        "mean_l1": 0.010695790138869893,
+        "median_l1": 0.009209288587955652,
+        "p95_l1": 0.022173406231206828
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n044_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n044_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 259,
+        "cycles_mean": 259.0,
+        "cycles_min": 259,
+        "rows": 12000,
+        "sum_prob_max": 1.0097503662109375,
+        "sum_prob_mean": 1.002151429494222,
+        "sum_prob_min": 0.987762451171875,
+        "sum_q16_max": 66175,
+        "sum_q16_mean": 65676.99608333333,
+        "sum_q16_min": 64734
+      },
+      "row_length_n": 44,
+      "rows": 12000
+    },
+    "45": {
+      "board_elapsed_seconds": 45.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.027871346419231734,
+        "mean_l1": 0.010917294764855387,
+        "median_l1": 0.009246840519980077,
+        "p95_l1": 0.022657286902009244
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n045_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n045_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 263,
+        "cycles_mean": 263.0,
+        "cycles_min": 263,
+        "rows": 12000,
+        "sum_prob_max": 1.0097198486328125,
+        "sum_prob_mean": 1.0021449712117514,
+        "sum_prob_min": 0.98779296875,
+        "sum_q16_max": 66173,
+        "sum_q16_mean": 65676.57283333334,
+        "sum_q16_min": 64736
+      },
+      "row_length_n": 45,
+      "rows": 12000
+    },
+    "46": {
+      "board_elapsed_seconds": 46.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.028388027834752434,
+        "mean_l1": 0.011033344896537992,
+        "median_l1": 0.009285415355796129,
+        "p95_l1": 0.02321312959039987
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n046_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n046_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 263,
+        "cycles_mean": 263.0,
+        "cycles_min": 263,
+        "rows": 12000,
+        "sum_prob_max": 1.0097198486328125,
+        "sum_prob_mean": 1.0021671028137207,
+        "sum_prob_min": 0.987762451171875,
+        "sum_q16_max": 66173,
+        "sum_q16_mean": 65678.02325,
+        "sum_q16_min": 64734
+      },
+      "row_length_n": 46,
+      "rows": 12000
+    },
+    "47": {
+      "board_elapsed_seconds": 46.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.029187444070372916,
+        "mean_l1": 0.01137445273920567,
+        "median_l1": 0.009403601967979687,
+        "p95_l1": 0.02384090308659062
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n047_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n047_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 263,
+        "cycles_mean": 263.0,
+        "cycles_min": 263,
+        "rows": 12000,
+        "sum_prob_max": 1.0097198486328125,
+        "sum_prob_mean": 1.0020569508870443,
+        "sum_prob_min": 0.9877471923828125,
+        "sum_q16_max": 66173,
+        "sum_q16_mean": 65670.80433333333,
+        "sum_q16_min": 64733
+      },
+      "row_length_n": 47,
+      "rows": 12000
+    },
+    "48": {
+      "board_elapsed_seconds": 49.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.029697564985629234,
+        "mean_l1": 0.011573800815325492,
+        "median_l1": 0.009497760662271653,
+        "p95_l1": 0.024400898116892025
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n048_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n048_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 262,
+        "cycles_mean": 262.0,
+        "cycles_min": 262,
+        "rows": 12000,
+        "sum_prob_max": 1.009735107421875,
+        "sum_prob_mean": 1.0021044031778972,
+        "sum_prob_min": 0.9877471923828125,
+        "sum_q16_max": 66174,
+        "sum_q16_mean": 65673.91416666667,
+        "sum_q16_min": 64733
+      },
+      "row_length_n": 48,
+      "rows": 12000
+    },
+    "49": {
+      "board_elapsed_seconds": 48.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.02975622537015589,
+        "mean_l1": 0.011778745001528377,
+        "median_l1": 0.009599086083825425,
+        "p95_l1": 0.02495647382123985
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n049_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n049_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 266,
+        "cycles_mean": 266.0,
+        "cycles_min": 266,
+        "rows": 12000,
+        "sum_prob_max": 1.0097198486328125,
+        "sum_prob_mean": 1.0021337038675944,
+        "sum_prob_min": 0.9877471923828125,
+        "sum_q16_max": 66173,
+        "sum_q16_mean": 65675.83441666666,
+        "sum_q16_min": 64733
+      },
+      "row_length_n": 49,
+      "rows": 12000
+    },
+    "5": {
+      "board_elapsed_seconds": 11.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.020173538071336317,
+        "mean_l1": 0.0033578630499969436,
+        "median_l1": 0.0017277296515431678,
+        "p95_l1": 0.009995411169854576
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n005_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n005_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 233,
+        "cycles_mean": 233.0,
+        "cycles_min": 233,
+        "rows": 12000,
+        "sum_prob_max": 1.010009765625,
+        "sum_prob_mean": 1.0016866238911946,
+        "sum_prob_min": 0.98809814453125,
+        "sum_q16_max": 66192,
+        "sum_q16_mean": 65646.53458333333,
+        "sum_q16_min": 64756
+      },
+      "row_length_n": 5,
+      "rows": 12000
+    },
+    "50": {
+      "board_elapsed_seconds": 49.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.030791240228939497,
+        "mean_l1": 0.011999730130588948,
+        "median_l1": 0.009699099256064112,
+        "p95_l1": 0.025495136698817134
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n050_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n050_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 266,
+        "cycles_mean": 266.0,
+        "cycles_min": 266,
+        "rows": 12000,
+        "sum_prob_max": 1.00970458984375,
+        "sum_prob_mean": 1.0021095695495605,
+        "sum_prob_min": 0.987701416015625,
+        "sum_q16_max": 66172,
+        "sum_q16_mean": 65674.25275,
+        "sum_q16_min": 64730
+      },
+      "row_length_n": 50,
+      "rows": 12000
+    },
+    "51": {
+      "board_elapsed_seconds": 50.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.031326828822102,
+        "mean_l1": 0.01234767791382592,
+        "median_l1": 0.00993027752064932,
+        "p95_l1": 0.026010612627566203
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n051_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n051_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 266,
+        "cycles_mean": 266.0,
+        "cycles_min": 266,
+        "rows": 12000,
+        "sum_prob_max": 1.00970458984375,
+        "sum_prob_mean": 1.0020703353881837,
+        "sum_prob_min": 0.98773193359375,
+        "sum_q16_max": 66172,
+        "sum_q16_mean": 65671.6815,
+        "sum_q16_min": 64732
+      },
+      "row_length_n": 51,
+      "rows": 12000
+    },
+    "52": {
+      "board_elapsed_seconds": 51.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03198912905694562,
+        "mean_l1": 0.012612722058309525,
+        "median_l1": 0.010072850422468145,
+        "p95_l1": 0.026754385554085068
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n052_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n052_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 265,
+        "cycles_mean": 265.0,
+        "cycles_min": 265,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.0020996119181316,
+        "sum_prob_min": 0.9876251220703125,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65673.60016666667,
+        "sum_q16_min": 64725
+      },
+      "row_length_n": 52,
+      "rows": 12000
+    },
+    "53": {
+      "board_elapsed_seconds": 52.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.032980490617172654,
+        "mean_l1": 0.012849868794694222,
+        "median_l1": 0.010168498023945467,
+        "p95_l1": 0.027531102457336306
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n053_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n053_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 269,
+        "cycles_mean": 269.0,
+        "cycles_min": 269,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.0020818023681641,
+        "sum_prob_min": 0.9876861572265625,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65672.433,
+        "sum_q16_min": 64729
+      },
+      "row_length_n": 53,
+      "rows": 12000
+    },
+    "54": {
+      "board_elapsed_seconds": 52.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03340293998977849,
+        "mean_l1": 0.013050062773201216,
+        "median_l1": 0.010322028417861624,
+        "p95_l1": 0.02792972259586496
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n054_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n054_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 269,
+        "cycles_mean": 269.0,
+        "cycles_min": 269,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.0021366437276205,
+        "sum_prob_min": 0.9876556396484375,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65676.02708333333,
+        "sum_q16_min": 64727
+      },
+      "row_length_n": 54,
+      "rows": 12000
+    },
+    "55": {
+      "board_elapsed_seconds": 53.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03360117057491337,
+        "mean_l1": 0.013376118419790809,
+        "median_l1": 0.010710808188809928,
+        "p95_l1": 0.028466581740262953
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n055_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n055_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 269,
+        "cycles_mean": 269.0,
+        "cycles_min": 269,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0020130488077799,
+        "sum_prob_min": 0.9876251220703125,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65667.92716666666,
+        "sum_q16_min": 64725
+      },
+      "row_length_n": 55,
+      "rows": 12000
+    },
+    "56": {
+      "board_elapsed_seconds": 55.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.034268077322418086,
+        "mean_l1": 0.013579753895092774,
+        "median_l1": 0.010763564166593468,
+        "p95_l1": 0.0291241421739163
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n056_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n056_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 268,
+        "cycles_mean": 268.0,
+        "cycles_min": 268,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.002154364267985,
+        "sum_prob_min": 0.9876708984375,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65677.18841666667,
+        "sum_q16_min": 64728
+      },
+      "row_length_n": 56,
+      "rows": 12000
+    },
+    "57": {
+      "board_elapsed_seconds": 56.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.034854588951097686,
+        "mean_l1": 0.013997174280708046,
+        "median_l1": 0.01125374278710637,
+        "p95_l1": 0.0299156755930637
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n057_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n057_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 272,
+        "cycles_mean": 272.0,
+        "cycles_min": 272,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0020193557739259,
+        "sum_prob_min": 0.987640380859375,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65668.3405,
+        "sum_q16_min": 64726
+      },
+      "row_length_n": 57,
+      "rows": 12000
+    },
+    "58": {
+      "board_elapsed_seconds": 56.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03566649781956886,
+        "mean_l1": 0.01411154962148541,
+        "median_l1": 0.011412665685300336,
+        "p95_l1": 0.030223953635207846
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n058_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n058_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 272,
+        "cycles_mean": 272.0,
+        "cycles_min": 272,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0020174725850424,
+        "sum_prob_min": 0.987579345703125,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65668.21708333334,
+        "sum_q16_min": 64722
+      },
+      "row_length_n": 58,
+      "rows": 12000
+    },
+    "59": {
+      "board_elapsed_seconds": 58.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03612145665940967,
+        "mean_l1": 0.014341427542594432,
+        "median_l1": 0.011453203431217966,
+        "p95_l1": 0.030773218182171744
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n059_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n059_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 272,
+        "cycles_mean": 272.0,
+        "cycles_min": 272,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0020863151550292,
+        "sum_prob_min": 0.98760986328125,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65672.72875,
+        "sum_q16_min": 64724
+      },
+      "row_length_n": 59,
+      "rows": 12000
+    },
+    "6": {
+      "board_elapsed_seconds": 12.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.019191645025084955,
+        "mean_l1": 0.00370508709805163,
+        "median_l1": 0.002221423596639817,
+        "p95_l1": 0.010452555524416356
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n006_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n006_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 233,
+        "cycles_mean": 233.0,
+        "cycles_min": 233,
+        "rows": 12000,
+        "sum_prob_max": 1.0099945068359375,
+        "sum_prob_mean": 1.001887353261312,
+        "sum_prob_min": 0.9881134033203125,
+        "sum_q16_max": 66191,
+        "sum_q16_mean": 65659.68958333334,
+        "sum_q16_min": 64757
+      },
+      "row_length_n": 6,
+      "rows": 12000
+    },
+    "60": {
+      "board_elapsed_seconds": 58.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.0368672818955269,
+        "mean_l1": 0.014588825810887482,
+        "median_l1": 0.011713664909890835,
+        "p95_l1": 0.031222089926764927
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n060_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n060_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 271,
+        "cycles_mean": 271.0,
+        "cycles_min": 271,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.002041311899821,
+        "sum_prob_min": 0.987579345703125,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65669.77941666667,
+        "sum_q16_min": 64722
+      },
+      "row_length_n": 60,
+      "rows": 12000
+    },
+    "61": {
+      "board_elapsed_seconds": 59.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03750343489243748,
+        "mean_l1": 0.014769611105435537,
+        "median_l1": 0.011842272828998454,
+        "p95_l1": 0.031849635427983455
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n061_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n061_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 275,
+        "cycles_mean": 275.0,
+        "cycles_min": 275,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.002054475148519,
+        "sum_prob_min": 0.987579345703125,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65670.64208333334,
+        "sum_q16_min": 64722
+      },
+      "row_length_n": 61,
+      "rows": 12000
+    },
+    "62": {
+      "board_elapsed_seconds": 60.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03804172530844746,
+        "mean_l1": 0.014994086405860207,
+        "median_l1": 0.012133182934303054,
+        "p95_l1": 0.032234349474943254
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n062_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n062_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 275,
+        "cycles_mean": 275.0,
+        "cycles_min": 275,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.001958652496338,
+        "sum_prob_min": 0.9876251220703125,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65664.36225,
+        "sum_q16_min": 64725
+      },
+      "row_length_n": 62,
+      "rows": 12000
+    },
+    "63": {
+      "board_elapsed_seconds": 60.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03877889729598053,
+        "mean_l1": 0.015274102616991553,
+        "median_l1": 0.012371685808774756,
+        "p95_l1": 0.03283639073062213
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n063_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n063_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 275,
+        "cycles_mean": 275.0,
+        "cycles_min": 275,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.001993943532308,
+        "sum_prob_min": 0.987548828125,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65666.67508333334,
+        "sum_q16_min": 64720
+      },
+      "row_length_n": 63,
+      "rows": 12000
+    },
+    "64": {
+      "board_elapsed_seconds": 60.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.03958269001330061,
+        "mean_l1": 0.015536246124719095,
+        "median_l1": 0.012507960980425848,
+        "p95_l1": 0.0334536455449996
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n064_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n064_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 274,
+        "cycles_mean": 274.0,
+        "cycles_min": 274,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.001969923655192,
+        "sum_prob_min": 0.9875946044921875,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65665.10091666666,
+        "sum_q16_min": 64723
+      },
+      "row_length_n": 64,
+      "rows": 12000
+    },
+    "65": {
+      "board_elapsed_seconds": 62.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.040115172926467185,
+        "mean_l1": 0.015733297100347043,
+        "median_l1": 0.012649936218153145,
+        "p95_l1": 0.03388358134204804
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n065_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n065_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 278,
+        "cycles_mean": 278.0,
+        "cycles_min": 278,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0020252672831218,
+        "sum_prob_min": 0.9875640869140625,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65668.72791666667,
+        "sum_q16_min": 64721
+      },
+      "row_length_n": 65,
+      "rows": 12000
+    },
+    "66": {
+      "board_elapsed_seconds": 63.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04096805279818477,
+        "mean_l1": 0.016141208357458862,
+        "median_l1": 0.013078252329791986,
+        "p95_l1": 0.035049526703107514
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n066_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n066_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 278,
+        "cycles_mean": 278.0,
+        "cycles_min": 278,
+        "rows": 12000,
+        "sum_prob_max": 1.0095977783203125,
+        "sum_prob_mean": 1.0019404385884603,
+        "sum_prob_min": 0.9875335693359375,
+        "sum_q16_max": 66165,
+        "sum_q16_mean": 65663.16858333333,
+        "sum_q16_min": 64719
+      },
+      "row_length_n": 66,
+      "rows": 12000
+    },
+    "67": {
+      "board_elapsed_seconds": 64.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.041674377917170165,
+        "mean_l1": 0.01621745791490805,
+        "median_l1": 0.013078664752915655,
+        "p95_l1": 0.03524997806347402
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n067_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n067_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 278,
+        "cycles_mean": 278.0,
+        "cycles_min": 278,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0020481109619142,
+        "sum_prob_min": 0.987518310546875,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65670.225,
+        "sum_q16_min": 64718
+      },
+      "row_length_n": 67,
+      "rows": 12000
+    },
+    "68": {
+      "board_elapsed_seconds": 66.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04211527756196044,
+        "mean_l1": 0.0165315324144481,
+        "median_l1": 0.01328065382242366,
+        "p95_l1": 0.03613574493884803
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n068_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n068_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 277,
+        "cycles_mean": 277.0,
+        "cycles_min": 277,
+        "rows": 12000,
+        "sum_prob_max": 1.00958251953125,
+        "sum_prob_mean": 1.002036511739095,
+        "sum_prob_min": 0.987548828125,
+        "sum_q16_max": 66164,
+        "sum_q16_mean": 65669.46483333333,
+        "sum_q16_min": 64720
+      },
+      "row_length_n": 68,
+      "rows": 12000
+    },
+    "69": {
+      "board_elapsed_seconds": 66.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.042871055342479744,
+        "mean_l1": 0.016843039960775255,
+        "median_l1": 0.013711784028967732,
+        "p95_l1": 0.036741252607838795
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n069_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n069_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 281,
+        "cycles_mean": 281.0,
+        "cycles_min": 281,
+        "rows": 12000,
+        "sum_prob_max": 1.0095977783203125,
+        "sum_prob_mean": 1.0019638353983562,
+        "sum_prob_min": 0.98748779296875,
+        "sum_q16_max": 66165,
+        "sum_q16_mean": 65664.70191666667,
+        "sum_q16_min": 64716
+      },
+      "row_length_n": 69,
+      "rows": 12000
+    },
+    "7": {
+      "board_elapsed_seconds": 13.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.01923664184716202,
+        "mean_l1": 0.003995814258353717,
+        "median_l1": 0.002511518056187794,
+        "p95_l1": 0.010862663816364838
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n007_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n007_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 233,
+        "cycles_mean": 233.0,
+        "cycles_min": 233,
+        "rows": 12000,
+        "sum_prob_max": 1.0099945068359375,
+        "sum_prob_mean": 1.0019934171040852,
+        "sum_prob_min": 0.988067626953125,
+        "sum_q16_max": 66191,
+        "sum_q16_mean": 65666.64058333333,
+        "sum_q16_min": 64754
+      },
+      "row_length_n": 7,
+      "rows": 12000
+    },
+    "70": {
+      "board_elapsed_seconds": 66.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04310391110723933,
+        "mean_l1": 0.017150149021631596,
+        "median_l1": 0.014010329987182102,
+        "p95_l1": 0.03706113320174182
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n070_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n070_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 281,
+        "cycles_mean": 281.0,
+        "cycles_min": 281,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0020140851338704,
+        "sum_prob_min": 0.987518310546875,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65667.99508333333,
+        "sum_q16_min": 64718
+      },
+      "row_length_n": 70,
+      "rows": 12000
+    },
+    "71": {
+      "board_elapsed_seconds": 67.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04408733845316105,
+        "mean_l1": 0.01747737334860341,
+        "median_l1": 0.014234780025567492,
+        "p95_l1": 0.03788519732371894
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n071_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n071_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 281,
+        "cycles_mean": 281.0,
+        "cycles_min": 281,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0019516067504883,
+        "sum_prob_min": 0.9874725341796875,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65663.9005,
+        "sum_q16_min": 64715
+      },
+      "row_length_n": 71,
+      "rows": 12000
+    },
+    "72": {
+      "board_elapsed_seconds": 68.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04442719870561054,
+        "mean_l1": 0.017743863922143027,
+        "median_l1": 0.01433520150017526,
+        "p95_l1": 0.038235770936304224
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n072_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n072_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 280,
+        "cycles_mean": 280.0,
+        "cycles_min": 280,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0019996617635092,
+        "sum_prob_min": 0.987457275390625,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65667.04983333334,
+        "sum_q16_min": 64714
+      },
+      "row_length_n": 72,
+      "rows": 12000
+    },
+    "73": {
+      "board_elapsed_seconds": 68.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.044983849379633366,
+        "mean_l1": 0.018076019027352296,
+        "median_l1": 0.014659175540476506,
+        "p95_l1": 0.03914875687938438
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n073_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n073_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 284,
+        "cycles_mean": 284.0,
+        "cycles_min": 284,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0020415306091308,
+        "sum_prob_min": 0.987457275390625,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65669.79375,
+        "sum_q16_min": 64714
+      },
+      "row_length_n": 73,
+      "rows": 12000
+    },
+    "74": {
+      "board_elapsed_seconds": 70.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04627246626489429,
+        "mean_l1": 0.018395472832250747,
+        "median_l1": 0.014980980044341431,
+        "p95_l1": 0.03951630146308375
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n074_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n074_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 284,
+        "cycles_mean": 284.0,
+        "cycles_min": 284,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.001936513264974,
+        "sum_prob_min": 0.987335205078125,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65662.91133333334,
+        "sum_q16_min": 64706
+      },
+      "row_length_n": 74,
+      "rows": 12000
+    },
+    "75": {
+      "board_elapsed_seconds": 70.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04645018114008255,
+        "mean_l1": 0.018501273334374985,
+        "median_l1": 0.01511329285118204,
+        "p95_l1": 0.03989679536029407
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n075_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n075_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 284,
+        "cycles_mean": 284.0,
+        "cycles_min": 284,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0019416580200196,
+        "sum_prob_min": 0.9875030517578125,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65663.2485,
+        "sum_q16_min": 64717
+      },
+      "row_length_n": 75,
+      "rows": 12000
+    },
+    "76": {
+      "board_elapsed_seconds": 72.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.047517954438819995,
+        "mean_l1": 0.01857401066422567,
+        "median_l1": 0.015178337400691222,
+        "p95_l1": 0.04023151977984788
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n076_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n076_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 283,
+        "cycles_mean": 283.0,
+        "cycles_min": 283,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0019541193644206,
+        "sum_prob_min": 0.9875335693359375,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65664.06516666667,
+        "sum_q16_min": 64719
+      },
+      "row_length_n": 76,
+      "rows": 12000
+    },
+    "77": {
+      "board_elapsed_seconds": 73.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.048192736356524116,
+        "mean_l1": 0.018865707745166813,
+        "median_l1": 0.015386811301100325,
+        "p95_l1": 0.04062039752811943
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n077_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n077_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 287,
+        "cycles_mean": 287.0,
+        "cycles_min": 287,
+        "rows": 12000,
+        "sum_prob_max": 1.0095672607421875,
+        "sum_prob_mean": 1.0019919687906902,
+        "sum_prob_min": 0.987396240234375,
+        "sum_q16_max": 66163,
+        "sum_q16_mean": 65666.54566666667,
+        "sum_q16_min": 64710
+      },
+      "row_length_n": 77,
+      "rows": 12000
+    },
+    "78": {
+      "board_elapsed_seconds": 73.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04863137750331508,
+        "mean_l1": 0.019242401304405278,
+        "median_l1": 0.015793255470223207,
+        "p95_l1": 0.04157185653121443
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n078_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n078_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 287,
+        "cycles_mean": 287.0,
+        "cycles_min": 287,
+        "rows": 12000,
+        "sum_prob_max": 1.00958251953125,
+        "sum_prob_mean": 1.0019285736083985,
+        "sum_prob_min": 0.9874267578125,
+        "sum_q16_max": 66164,
+        "sum_q16_mean": 65662.391,
+        "sum_q16_min": 64712
+      },
+      "row_length_n": 78,
+      "rows": 12000
+    },
+    "79": {
+      "board_elapsed_seconds": 74.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.04906054056690542,
+        "mean_l1": 0.01970377287238055,
+        "median_l1": 0.016068281044686807,
+        "p95_l1": 0.04218471116852207
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n079_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n079_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 287,
+        "cycles_mean": 287.0,
+        "cycles_min": 287,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.001883076985677,
+        "sum_prob_min": 0.987457275390625,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65659.40933333333,
+        "sum_q16_min": 64714
+      },
+      "row_length_n": 79,
+      "rows": 12000
+    },
+    "8": {
+      "board_elapsed_seconds": 14.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.01880065459939651,
+        "mean_l1": 0.004268436174714741,
+        "median_l1": 0.0029665266391286638,
+        "p95_l1": 0.011289361817910753
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n008_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n008_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 232,
+        "cycles_mean": 232.0,
+        "cycles_min": 232,
+        "rows": 12000,
+        "sum_prob_max": 1.009979248046875,
+        "sum_prob_mean": 1.002030086517334,
+        "sum_prob_min": 0.9880828857421875,
+        "sum_q16_max": 66190,
+        "sum_q16_mean": 65669.04375,
+        "sum_q16_min": 64755
+      },
+      "row_length_n": 8,
+      "rows": 12000
+    },
+    "80": {
+      "board_elapsed_seconds": 76.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05005194686033029,
+        "mean_l1": 0.02006982344210799,
+        "median_l1": 0.016445524425801786,
+        "p95_l1": 0.043166197142002836
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n080_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n080_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 286,
+        "cycles_mean": 286.0,
+        "cycles_min": 286,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0018678169250488,
+        "sum_prob_min": 0.9873199462890625,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65658.40925,
+        "sum_q16_min": 64705
+      },
+      "row_length_n": 80,
+      "rows": 12000
+    },
+    "81": {
+      "board_elapsed_seconds": 77.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05037003884420063,
+        "mean_l1": 0.02011551250489147,
+        "median_l1": 0.016460303353974824,
+        "p95_l1": 0.04366605762768784
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n081_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n081_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 290,
+        "cycles_mean": 290.0,
+        "cycles_min": 290,
+        "rows": 12000,
+        "sum_prob_max": 1.00958251953125,
+        "sum_prob_mean": 1.0019443575541178,
+        "sum_prob_min": 0.987274169921875,
+        "sum_q16_max": 66164,
+        "sum_q16_mean": 65663.42541666667,
+        "sum_q16_min": 64702
+      },
+      "row_length_n": 81,
+      "rows": 12000
+    },
+    "82": {
+      "board_elapsed_seconds": 77.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05091923850741864,
+        "mean_l1": 0.020443459402207074,
+        "median_l1": 0.016706269667455906,
+        "p95_l1": 0.043924515334463954
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n082_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n082_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 290,
+        "cycles_mean": 290.0,
+        "cycles_min": 290,
+        "rows": 12000,
+        "sum_prob_max": 1.0095977783203125,
+        "sum_prob_mean": 1.0018528760274252,
+        "sum_prob_min": 0.9871978759765625,
+        "sum_q16_max": 66165,
+        "sum_q16_mean": 65657.43008333334,
+        "sum_q16_min": 64697
+      },
+      "row_length_n": 82,
+      "rows": 12000
+    },
+    "83": {
+      "board_elapsed_seconds": 77.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.051754875148332276,
+        "mean_l1": 0.02087798147697149,
+        "median_l1": 0.017165050298866398,
+        "p95_l1": 0.045044714090103494
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n083_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n083_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 290,
+        "cycles_mean": 290.0,
+        "cycles_min": 290,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.0018865509033203,
+        "sum_prob_min": 0.987396240234375,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65659.637,
+        "sum_q16_min": 64710
+      },
+      "row_length_n": 83,
+      "rows": 12000
+    },
+    "84": {
+      "board_elapsed_seconds": 80.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05245641556183756,
+        "mean_l1": 0.021015430418493238,
+        "median_l1": 0.01723213163868941,
+        "p95_l1": 0.04541615751815467
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n084_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n084_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 289,
+        "cycles_mean": 289.0,
+        "cycles_min": 289,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.0019285367329915,
+        "sum_prob_min": 0.987274169921875,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65662.38858333333,
+        "sum_q16_min": 64702
+      },
+      "row_length_n": 84,
+      "rows": 12000
+    },
+    "85": {
+      "board_elapsed_seconds": 79.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.053250853250537994,
+        "mean_l1": 0.021264453756232083,
+        "median_l1": 0.017316000122118213,
+        "p95_l1": 0.04613339439757062
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n085_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n085_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 293,
+        "cycles_mean": 293.0,
+        "cycles_min": 293,
+        "rows": 12000,
+        "sum_prob_max": 1.0095672607421875,
+        "sum_prob_mean": 1.0019017130533854,
+        "sum_prob_min": 0.987335205078125,
+        "sum_q16_max": 66163,
+        "sum_q16_mean": 65660.63066666666,
+        "sum_q16_min": 64706
+      },
+      "row_length_n": 85,
+      "rows": 12000
+    },
+    "86": {
+      "board_elapsed_seconds": 80.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.053373272971334464,
+        "mean_l1": 0.021386581816527035,
+        "median_l1": 0.01769919876945212,
+        "p95_l1": 0.046328490227211264
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n086_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n086_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 293,
+        "cycles_mean": 293.0,
+        "cycles_min": 293,
+        "rows": 12000,
+        "sum_prob_max": 1.009552001953125,
+        "sum_prob_mean": 1.0018364982604981,
+        "sum_prob_min": 0.987396240234375,
+        "sum_q16_max": 66162,
+        "sum_q16_mean": 65656.35675,
+        "sum_q16_min": 64710
+      },
+      "row_length_n": 86,
+      "rows": 12000
+    },
+    "87": {
+      "board_elapsed_seconds": 81.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05450131233957298,
+        "mean_l1": 0.021877356588765867,
+        "median_l1": 0.01826811406173496,
+        "p95_l1": 0.04717419742920087
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n087_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n087_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 293,
+        "cycles_mean": 293.0,
+        "cycles_min": 293,
+        "rows": 12000,
+        "sum_prob_max": 1.0096435546875,
+        "sum_prob_mean": 1.001849496205648,
+        "sum_prob_min": 0.987213134765625,
+        "sum_q16_max": 66168,
+        "sum_q16_mean": 65657.20858333334,
+        "sum_q16_min": 64698
+      },
+      "row_length_n": 87,
+      "rows": 12000
+    },
+    "88": {
+      "board_elapsed_seconds": 81.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05490828527940915,
+        "mean_l1": 0.022083261315341256,
+        "median_l1": 0.018377481107411015,
+        "p95_l1": 0.0476690815674754
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n088_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n088_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 292,
+        "cycles_mean": 292.0,
+        "cycles_min": 292,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.001825522104899,
+        "sum_prob_min": 0.987274169921875,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65655.63741666666,
+        "sum_q16_min": 64702
+      },
+      "row_length_n": 88,
+      "rows": 12000
+    },
+    "89": {
+      "board_elapsed_seconds": 83.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05543634223188214,
+        "mean_l1": 0.022244634696901286,
+        "median_l1": 0.018255829811910054,
+        "p95_l1": 0.047978740249889074
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n089_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n089_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 296,
+        "cycles_mean": 296.0,
+        "cycles_min": 296,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.0019216372172037,
+        "sum_prob_min": 0.9873809814453125,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65661.93641666666,
+        "sum_q16_min": 64709
+      },
+      "row_length_n": 89,
+      "rows": 12000
+    },
+    "9": {
+      "board_elapsed_seconds": 15.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.020134448782091557,
+        "mean_l1": 0.004467303085022385,
+        "median_l1": 0.0033314920474050184,
+        "p95_l1": 0.011305991316118464
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n009_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n009_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 236,
+        "cycles_mean": 236.0,
+        "cycles_min": 236,
+        "rows": 12000,
+        "sum_prob_max": 1.009979248046875,
+        "sum_prob_mean": 1.0020923194885254,
+        "sum_prob_min": 0.988067626953125,
+        "sum_q16_max": 66190,
+        "sum_q16_mean": 65673.12225,
+        "sum_q16_min": 64754
+      },
+      "row_length_n": 9,
+      "rows": 12000
+    },
+    "90": {
+      "board_elapsed_seconds": 83.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05613889385077603,
+        "mean_l1": 0.022719549783681132,
+        "median_l1": 0.018945077009121045,
+        "p95_l1": 0.048713885905130226
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n090_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n090_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 296,
+        "cycles_mean": 296.0,
+        "cycles_min": 296,
+        "rows": 12000,
+        "sum_prob_max": 1.009613037109375,
+        "sum_prob_mean": 1.0018382784525552,
+        "sum_prob_min": 0.9872589111328125,
+        "sum_q16_max": 66166,
+        "sum_q16_mean": 65656.47341666666,
+        "sum_q16_min": 64701
+      },
+      "row_length_n": 90,
+      "rows": 12000
+    },
+    "91": {
+      "board_elapsed_seconds": 84.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05650126933163469,
+        "mean_l1": 0.022820512953544043,
+        "median_l1": 0.019170771878026252,
+        "p95_l1": 0.04914943160325445
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n091_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n091_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 296,
+        "cycles_mean": 296.0,
+        "cycles_min": 296,
+        "rows": 12000,
+        "sum_prob_max": 1.0095977783203125,
+        "sum_prob_mean": 1.0018815104166667,
+        "sum_prob_min": 0.98712158203125,
+        "sum_q16_max": 66165,
+        "sum_q16_mean": 65659.30666666667,
+        "sum_q16_min": 64692
+      },
+      "row_length_n": 91,
+      "rows": 12000
+    },
+    "92": {
+      "board_elapsed_seconds": 86.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.057244520491303255,
+        "mean_l1": 0.02300159001765359,
+        "median_l1": 0.019378494702764686,
+        "p95_l1": 0.04935583135905818
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n092_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n092_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 295,
+        "cycles_mean": 295.0,
+        "cycles_min": 295,
+        "rows": 12000,
+        "sum_prob_max": 1.00958251953125,
+        "sum_prob_mean": 1.0018438873291016,
+        "sum_prob_min": 0.9872589111328125,
+        "sum_q16_max": 66164,
+        "sum_q16_mean": 65656.841,
+        "sum_q16_min": 64701
+      },
+      "row_length_n": 92,
+      "rows": 12000
+    },
+    "93": {
+      "board_elapsed_seconds": 84.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05771676295648201,
+        "mean_l1": 0.023308794184149075,
+        "median_l1": 0.01962168539978336,
+        "p95_l1": 0.0501384452881119
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n093_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n093_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 299,
+        "cycles_mean": 299.0,
+        "cycles_min": 299,
+        "rows": 12000,
+        "sum_prob_max": 1.0096893310546875,
+        "sum_prob_mean": 1.001802651723226,
+        "sum_prob_min": 0.9871826171875,
+        "sum_q16_max": 66171,
+        "sum_q16_mean": 65654.13858333333,
+        "sum_q16_min": 64696
+      },
+      "row_length_n": 93,
+      "rows": 12000
+    },
+    "94": {
+      "board_elapsed_seconds": 86.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.058401956482699344,
+        "mean_l1": 0.02366136594057163,
+        "median_l1": 0.019867847617706873,
+        "p95_l1": 0.050748848755395745
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n094_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n094_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 299,
+        "cycles_mean": 299.0,
+        "cycles_min": 299,
+        "rows": 12000,
+        "sum_prob_max": 1.0096282958984375,
+        "sum_prob_mean": 1.0018444213867188,
+        "sum_prob_min": 0.9873199462890625,
+        "sum_q16_max": 66167,
+        "sum_q16_mean": 65656.876,
+        "sum_q16_min": 64705
+      },
+      "row_length_n": 94,
+      "rows": 12000
+    },
+    "95": {
+      "board_elapsed_seconds": 87.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05970350983618744,
+        "mean_l1": 0.024016700180103493,
+        "median_l1": 0.020269963574444758,
+        "p95_l1": 0.05158826216156314
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n095_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n095_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 299,
+        "cycles_mean": 299.0,
+        "cycles_min": 299,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0018331044514974,
+        "sum_prob_min": 0.98724365234375,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65656.13433333334,
+        "sum_q16_min": 64700
+      },
+      "row_length_n": 95,
+      "rows": 12000
+    },
+    "96": {
+      "board_elapsed_seconds": 88.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.05956478479207202,
+        "mean_l1": 0.024437099886257044,
+        "median_l1": 0.02072788287355934,
+        "p95_l1": 0.052095589266762075
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n096_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n096_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 298,
+        "cycles_mean": 298.0,
+        "cycles_min": 298,
+        "rows": 12000,
+        "sum_prob_max": 1.009674072265625,
+        "sum_prob_mean": 1.00178582127889,
+        "sum_prob_min": 0.9871673583984375,
+        "sum_q16_max": 66170,
+        "sum_q16_mean": 65653.03558333333,
+        "sum_q16_min": 64695
+      },
+      "row_length_n": 96,
+      "rows": 12000
+    },
+    "97": {
+      "board_elapsed_seconds": 88.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06027109341848798,
+        "mean_l1": 0.02449352263697051,
+        "median_l1": 0.020626460641521644,
+        "p95_l1": 0.052423542168819254
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n097_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n097_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 302,
+        "cycles_mean": 302.0,
+        "cycles_min": 302,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0018866882324218,
+        "sum_prob_min": 0.987213134765625,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65659.646,
+        "sum_q16_min": 64698
+      },
+      "row_length_n": 97,
+      "rows": 12000
+    },
+    "98": {
+      "board_elapsed_seconds": 90.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.061154276094978983,
+        "mean_l1": 0.024877965900672275,
+        "median_l1": 0.021136355512986715,
+        "p95_l1": 0.05325525756585423
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n098_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n098_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 302,
+        "cycles_mean": 302.0,
+        "cycles_min": 302,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0018060938517253,
+        "sum_prob_min": 0.987152099609375,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65654.36416666667,
+        "sum_q16_min": 64694
+      },
+      "row_length_n": 98,
+      "rows": 12000
+    },
+    "99": {
+      "board_elapsed_seconds": 91.0,
+      "board_l1_vs_fp": {
+        "max_l1": 0.06219715397953461,
+        "mean_l1": 0.02542461001987558,
+        "median_l1": 0.021530236045661566,
+        "p95_l1": 0.05432201233834426
+      },
+      "board_log": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n099_pynq_linux_raw.log",
+      "board_output_csv": "verification/results_pynq_linux/workload_b_full_causal_raw/track2_full_causal_n099_pynq_linux_raw.csv",
+      "board_vs_matched_pwl_recip": {
+        "max_abs_q16_diff": 0,
+        "mean_abs_q16_diff": 0.0,
+        "nonzero_q16_diff_count": 0
+      },
+      "coprocessor_output": {
+        "cycles_max": 302,
+        "cycles_mean": 302.0,
+        "cycles_min": 302,
+        "rows": 12000,
+        "sum_prob_max": 1.0096588134765625,
+        "sum_prob_mean": 1.0017933870951334,
+        "sum_prob_min": 0.9871368408203125,
+        "sum_q16_max": 66169,
+        "sum_q16_mean": 65653.53141666666,
+        "sum_q16_min": 64693
+      },
+      "row_length_n": 99,
+      "rows": 12000
+    }
+  },
+  "prepare_summary": "workloads/attention/extensions/track2_distilgpt2_wikitext_n128_s1000/results/track2_full_causal_prepare_summary.json",
+  "run_id": "track2_distilgpt2_wikitext_n128_s1000"
+}

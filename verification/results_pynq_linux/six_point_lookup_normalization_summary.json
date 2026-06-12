@@ -1,0 +1,113 @@
+{
+  "mechanism_note": "Taylor+shift uses clamped x>=-8 seventh-order Q16.16 Taylor exp plus next-power-of-two shift normalization. Matched/PL path uses clamped 17-point PWL exp, 64-bit accumulation, and 16-segment reciprocal table.",
+  "points": [
+    2,
+    8,
+    32,
+    64,
+    128,
+    256
+  ],
+  "pwl_exp_denominator_range": [
+    1.7486724853515625,
+    3.96441650390625
+  ],
+  "pwl_probability_sum_range": [
+    0.998077392578125,
+    1.007415771484375
+  ],
+  "pwl_recip_normalized_mantissa_range": [
+    1.7486572265625,
+    1.982208251953125
+  ],
+  "rows": [
+    {
+      "matched_pwl_arm_exp_denominator": 1.748672485,
+      "matched_pwl_arm_shift_debug": 0,
+      "matched_pwl_arm_sum": 1.007415771,
+      "n": 2,
+      "pwl_debug_shift": 0,
+      "pwl_exp_denominator_q16_float": 1.7486724853515625,
+      "pwl_pl_cycles": 229,
+      "pwl_pl_probability_sum": 1.007415771484375,
+      "pwl_recip_normalized_mantissa": 1.7486572265625,
+      "taylor_shift_arm_exp_denominator": 1.740814209,
+      "taylor_shift_arm_shift": 1,
+      "taylor_shift_arm_sum": 0.870407104
+    },
+    {
+      "matched_pwl_arm_exp_denominator": 3.535476685,
+      "matched_pwl_arm_shift_debug": 1,
+      "matched_pwl_arm_sum": 1.002990723,
+      "n": 8,
+      "pwl_debug_shift": 1,
+      "pwl_exp_denominator_q16_float": 3.5354766845703125,
+      "pwl_pl_cycles": 232,
+      "pwl_pl_probability_sum": 1.00299072265625,
+      "pwl_recip_normalized_mantissa": 1.767730712890625,
+      "taylor_shift_arm_exp_denominator": 3.498031616,
+      "taylor_shift_arm_shift": 2,
+      "taylor_shift_arm_sum": 0.874465942
+    },
+    {
+      "matched_pwl_arm_exp_denominator": 3.889221191,
+      "matched_pwl_arm_shift_debug": 1,
+      "matched_pwl_arm_sum": 0.999816895,
+      "n": 32,
+      "pwl_debug_shift": 1,
+      "pwl_exp_denominator_q16_float": 3.88922119140625,
+      "pwl_pl_cycles": 250,
+      "pwl_pl_probability_sum": 0.99981689453125,
+      "pwl_recip_normalized_mantissa": 1.944610595703125,
+      "taylor_shift_arm_exp_denominator": 43.226623535,
+      "taylor_shift_arm_shift": 6,
+      "taylor_shift_arm_sum": 0.675323486
+    },
+    {
+      "matched_pwl_arm_exp_denominator": 3.899978638,
+      "matched_pwl_arm_shift_debug": 1,
+      "matched_pwl_arm_sum": 0.999542236,
+      "n": 64,
+      "pwl_debug_shift": 1,
+      "pwl_exp_denominator_q16_float": 3.8999786376953125,
+      "pwl_pl_cycles": 274,
+      "pwl_pl_probability_sum": 0.999542236328125,
+      "pwl_recip_normalized_mantissa": 1.949981689453125,
+      "taylor_shift_arm_exp_denominator": 43.22706604,
+      "taylor_shift_arm_shift": 6,
+      "taylor_shift_arm_sum": 0.675323486
+    },
+    {
+      "matched_pwl_arm_exp_denominator": 3.921478271,
+      "matched_pwl_arm_shift_debug": 1,
+      "matched_pwl_arm_sum": 0.999099731,
+      "n": 128,
+      "pwl_debug_shift": 1,
+      "pwl_exp_denominator_q16_float": 3.921478271484375,
+      "pwl_pl_cycles": 322,
+      "pwl_pl_probability_sum": 0.9990997314453125,
+      "pwl_recip_normalized_mantissa": 1.960723876953125,
+      "taylor_shift_arm_exp_denominator": 43.227172852,
+      "taylor_shift_arm_shift": 6,
+      "taylor_shift_arm_sum": 0.675323486
+    },
+    {
+      "matched_pwl_arm_exp_denominator": 3.964416504,
+      "matched_pwl_arm_shift_debug": 1,
+      "matched_pwl_arm_sum": 0.998077393,
+      "n": 256,
+      "pwl_debug_shift": 1,
+      "pwl_exp_denominator_q16_float": 3.96441650390625,
+      "pwl_pl_cycles": 418,
+      "pwl_pl_probability_sum": 0.998077392578125,
+      "pwl_recip_normalized_mantissa": 1.982208251953125,
+      "taylor_shift_arm_exp_denominator": 43.226638794,
+      "taylor_shift_arm_shift": 6,
+      "taylor_shift_arm_sum": 0.675323486
+    }
+  ],
+  "taylor_shift_probability_sum_range": [
+    0.675323486,
+    0.874465942
+  ]
+}

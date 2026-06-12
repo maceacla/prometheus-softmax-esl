@@ -1,0 +1,19 @@
+{
+  "bit_exact_vs_prior_jtag_final_token": true,
+  "columns": 128,
+  "cycles_max": 322,
+  "cycles_mean": 322.0,
+  "cycles_min": 322,
+  "max_abs_q16_diff_vs_prior": 0,
+  "nonzero_q16_diff_count_vs_prior": 0,
+  "prior_cycles_max": 322,
+  "prior_cycles_mean": 322.0,
+  "prior_cycles_min": 322,
+  "prior_sum_max": 1.0095367431640625,
+  "prior_sum_mean": 1.001531052907308,
+  "prior_sum_min": 0.986785888671875,
+  "rows": 12000,
+  "sum_max": 1.0095367431640625,
+  "sum_mean": 1.001531052907308,
+  "sum_min": 0.986785888671875
+}

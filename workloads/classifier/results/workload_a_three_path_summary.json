@@ -1,0 +1,33 @@
+{
+  "classifier": "Google Speech Commands V2 35-class DS-CNN keyword spotter",
+  "test_samples": 11005,
+  "classes": 35,
+  "identical_logits_source": "<release-root>/workloads/classifier/artifacts/workload_a_test_logits.npy",
+  "identical_q16_logits_source": "<release-root>/workloads/classifier/artifacts/workload_a_test_logits_q16.npy",
+  "coprocessor_raw_csv": "<release-root>/workloads/classifier/results/workload_a_coprocessor_raw.csv",
+  "per_sample_max_csv": "<release-root>/workloads/classifier/results/workload_a_three_path_max_probs.csv",
+  "threshold_curve_csv": "<release-root>/workloads/classifier/results/workload_a_threshold_curves_three_path.csv",
+  "figure_png": "<release-root>/workloads/classifier/plots/workload_a_threshold_curves_three_path.png",
+  "matched_control_threshold_curve_csv": "<release-root>/workloads/classifier/results/workload_a_threshold_curves_matched_control.csv",
+  "matched_control_figure_png": "<release-root>/workloads/classifier/plots/workload_a_threshold_curves_matched_control.png",
+  "tau_0_7": {
+    "fp_reference": 0.7648341662880509,
+    "prometheus_coprocessor": 0.7649250340754202,
+    "rv32im_software": 0.5769195820081781
+  },
+  "tau_0_7_matched_control": {
+    "fp_reference": 0.7648341662880509,
+    "prometheus_coprocessor": 0.7649250340754202,
+    "rv32im_matched_pwl_recip": 0.7649250340754202,
+    "rv32im_taylor_shift": 0.5769195820081781
+  },
+  "matched_sum_min": 0.9878387451171875,
+  "matched_sum_mean": 1.0013486662002002,
+  "matched_sum_max": 1.0097808837890625,
+  "coprocessor_sum_min": 0.9878387451171875,
+  "coprocessor_sum_mean": 1.0013486662002002,
+  "coprocessor_sum_max": 1.0097808837890625,
+  "coprocessor_cycles_min": 254,
+  "coprocessor_cycles_mean": 254.0,
+  "coprocessor_cycles_max": 254
+}

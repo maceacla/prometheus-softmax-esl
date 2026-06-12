@@ -1,0 +1,9 @@
+variant,n,arm_us,effective_cycles,sum,sctlr
+jtag_psinit_icache_bpu,128,35.946370482,23964.247,0.999099731,"0x08C51878 MMU off, D-cache off, I-cache on, BPU on"
+jtag_psinit_skipreset,128,47.934076476,31956.051,0.999099731,"0x08C50078 MMU off, D-cache off, I-cache off, BPU off"
+old_jtag_default,128,48.046610976,32031.074,0.999099731,not recorded in original CSV
+pynq_linux_userspace,128,10.269600790,6846.401,0.999099731,Linux-managed MMU/cache runtime
+jtag_psinit_icache_bpu,256,70.808158465,47205.439,0.998077393,"0x08C51878 MMU off, D-cache off, I-cache on, BPU on"
+jtag_psinit_skipreset,256,92.862001454,61908.001,0.998077393,"0x08C50078 MMU off, D-cache off, I-cache off, BPU off"
+old_jtag_default,256,93.550564453,62367.043,0.998077393,not recorded in original CSV
+pynq_linux_userspace,256,20.142555720,13428.370,0.998077393,Linux-managed MMU/cache runtime

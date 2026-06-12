@@ -1,0 +1,27 @@
+{
+  "dataset": "Google Speech Commands V2",
+  "classifier": "compact depthwise-separable CNN keyword spotter",
+  "classes": 35,
+  "test_samples": 11005,
+  "test_accuracy_from_logits": 0.8882326215356656,
+  "logit_shape": [
+    11005,
+    35
+  ],
+  "q16_logit_min": -1467586,
+  "q16_logit_max": 1133874,
+  "q16_saturation_count": 0,
+  "tau_0_7": {
+    "fp_reference": 0.7648341662880509,
+    "rv32im_software_emulation": 0.5769195820081781
+  },
+  "outputs": {
+    "logits_npy": "<release-root>/workloads/classifier/artifacts/workload_a_test_logits.npy",
+    "labels_npy": "<release-root>/workloads/classifier/artifacts/workload_a_test_labels.npy",
+    "logits_q16_npy": "<release-root>/workloads/classifier/artifacts/workload_a_test_logits_q16.npy",
+    "logits_csv": "<release-root>/workloads/classifier/results/workload_a_test_logits.csv",
+    "initial_threshold_curves_csv": "<release-root>/workloads/classifier/results/workload_a_initial_threshold_curves.csv",
+    "initial_threshold_curves_plot": "<release-root>/workloads/classifier/plots/workload_a_initial_threshold_curves.png"
+  },
+  "note": "The coprocessor curve is intentionally not filled here; this setup exports Q16.16 logits for the board run."
+}

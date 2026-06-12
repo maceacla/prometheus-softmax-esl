@@ -1,0 +1,29 @@
+{
+  "title": "Q16.16 Softmax ESL Artifact",
+  "upload_type": "software",
+  "description": "Release artifact for a PYNQ-Z1/Zynq-7020 Q16.16 Softmax coprocessor integrated with an HLS RV32I/M controller. The archive contains HLS source, firmware, bitstream, verification scripts, compact result artifacts, and workload scripts for the reported confidence-threshold and attention-layer measurements.",
+  "creators": [
+    {
+      "name": "Levine, Jesse"
+    },
+    {
+      "name": "MacEachern, Leonard"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Softmax",
+    "RISC-V",
+    "FPGA",
+    "PYNQ-Z1",
+    "fixed-point arithmetic",
+    "edge inference"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/maceacla/prometheus-softmax-esl",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

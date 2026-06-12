@@ -1,0 +1,31 @@
+Linux pynq 6.6.10-xilinx-v2024.1-g916a1f7c7222 #1 SMP PREEMPT Sat Apr 27 05:22:24 UTC 2024 armv7l armv7l armv7l GNU/Linux
+
+--- os-release ---
+NAME="PynqLinux"
+VERSION="3.0 (Carlisle)"
+ID=pynqlinux
+ID_LIKE=ubuntu
+PRETTY_NAME="PynqLinux, based on Ubuntu 22.04"
+VERSION_ID="3.0"
+HOME_URL="https://www.pynq.io/"
+SUPPORT_URL="https://discuss.pynq.io/"
+BUG_REPORT_URL="https://www.pynq.io"
+PRIVACY_POLICY_URL="https://www.pynq.io"
+VERSION_CODENAME=Carlisle
+UBUNTU_CODENAME=jammy
+
+--- gcc ---
+gcc (Ubuntu 11.2.0-19ubuntu1) 11.2.0
+
+--- cpuinfo ---
+processor	: 0
+model name	: ARMv7 Processor rev 0 (v7l)
+BogoMIPS	: 325.00
+CPU architecture: 7
+processor	: 1
+model name	: ARMv7 Processor rev 0 (v7l)
+BogoMIPS	: 325.00
+CPU architecture: 7
+Hardware	: Xilinx Zynq Platform
+
+--- cpufreq ---

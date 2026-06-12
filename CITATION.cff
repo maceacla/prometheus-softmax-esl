@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the associated paper and archived software release."
+title: "Q16.16 Softmax ESL Artifact"
+version: "1.0.0"
+type: software
+authors:
+  - family-names: Levine
+    given-names: Jesse
+  - family-names: MacEachern
+    given-names: Leonard
+repository-code: "https://github.com/maceacla/prometheus-softmax-esl"
+date-released: "2026-05-26"
+keywords:
+  - Softmax
+  - RISC-V
+  - FPGA
+  - PYNQ-Z1
+  - fixed-point arithmetic
+  - edge inference
+license: MIT

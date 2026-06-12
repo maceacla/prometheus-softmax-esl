@@ -1,0 +1,31 @@
+{
+  "bit_exact_with_matched_pwl_software": true,
+  "classes": 35,
+  "coprocessor_cycles_max": 254,
+  "coprocessor_cycles_mean": 254.0,
+  "coprocessor_cycles_min": 254,
+  "coprocessor_sum_max": 1.0097808837890625,
+  "coprocessor_sum_mean": 1.0013486662002002,
+  "coprocessor_sum_min": 0.9878387451171875,
+  "max_abs_q16_difference_vs_matched_pwl": 0,
+  "prior_jtag_coprocessor_cycles_mean": 254.0,
+  "prior_jtag_coprocessor_sum_max": 1.0097808837890625,
+  "prior_jtag_coprocessor_sum_min": 0.9878387451171875,
+  "prior_jtag_tau_0_7_matched_control": {
+    "fp_reference": 0.7648341662880509,
+    "prometheus_coprocessor": 0.7649250340754202,
+    "rv32im_matched_pwl_recip": 0.7649250340754202,
+    "rv32im_taylor_shift": 0.5769195820081781
+  },
+  "pynq_linux_raw_csv": "verification/results_pynq_linux/workload_a_pynq_linux_raw.csv",
+  "samples": 11005,
+  "source_input": "workloads/classifier/cache/workload_a_coprocessor_inputs.csv",
+  "tau_0_7": {
+    "fp_reference": 0.7648341662880509,
+    "matched_pwl_recip_sw": 0.7649250340754202,
+    "pynq_linux_coprocessor": 0.7649250340754202,
+    "taylor_shift_sw": 0.5769195820081781
+  },
+  "threshold_curve_csv": "verification/results_pynq_linux/workload_a_pynq_linux_threshold_curves.csv",
+  "threshold_plot_png": "verification/results_pynq_linux/workload_a_pynq_linux_threshold_curves.png"
+}
